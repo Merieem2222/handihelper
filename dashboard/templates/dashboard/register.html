@@ -1,0 +1,125 @@
+{% extends 'dashboard/base.html' %}
+
+{% block title %}Inscription - HandiHelper{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+            <div class="glass-card p-4 p-md-5">
+                <div class="text-center mb-4">
+                    <div class="rounded-circle bg-gradient p-3 d-inline-block mb-3">
+                        <i class="fas fa-user-plus fa-2x text-white"></i>
+                    </div>
+                    <h2 class="gradient-text fw-bold">Inscription</h2>
+                    <p class="text-muted">Créez votre compte gratuitement</p>
+                </div>
+
+                {% if form.errors %}
+                <div class="alert alert-danger">
+                    <strong>Erreurs :</strong>
+                    <ul class="mb-0 mt-2">
+                        {% for field, errors in form.errors.items %}
+                            {% for error in errors %}
+                                <li>{{ error }}</li>
+                            {% endfor %}
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
+
+                <!-- FORMULAIRE MANUEL SANS Django forms -->
+                <form method="post" novalidate>
+                    {% csrf_token %}
+
+                    <!-- Username -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">
+                            <i class="fas fa-user me-1"></i>Nom d'utilisateur
+                        </label>
+                        <input type="text"
+                               name="username"
+                               class="form-control"
+                               required
+                               placeholder="ex: supermaman24"
+                               value="{{ form.username.value|default:'' }}">
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">
+                            <i class="fas fa-envelope me-1"></i>Adresse email
+                        </label>
+                        <input type="email"
+                               name="email"
+                               class="form-control"
+                               required
+                               placeholder="votre@email.com"
+                               value="{{ form.email.value|default:'' }}">
+                    </div>
+
+                    <!-- Mot de passe 1 -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">
+                            <i class="fas fa-lock me-1"></i>Mot de passe
+                        </label>
+                        <input type="password"
+                               name="password1"
+                               class="form-control"
+                               required
+                               placeholder="Créez un mot de passe sécurisé">
+                        <small class="text-muted">Minimum 8 caractères, pas uniquement des chiffres.</small>
+                    </div>
+
+                    <!-- Mot de passe 2 -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">
+                            <i class="fas fa-lock me-1"></i>Confirmer le mot de passe
+                        </label>
+                        <input type="password"
+                               name="password2"
+                               class="form-control"
+                               required
+                               placeholder="Retapez votre mot de passe">
+                    </div>
+
+                    <button type="submit" class="btn btn-gradient w-100 py-3 fw-bold mt-3">
+                        <i class="fas fa-user-check me-2"></i>Créer mon compte
+                    </button>
+                </form>
+
+                <hr class="my-4">
+
+                <div class="text-center">
+                    <p class="mb-2 text-muted">Déjà un compte ?</p>
+                    <a href="{% url 'login' %}" class="btn btn-outline-primary w-100 py-2">
+                        <i class="fas fa-sign-in-alt me-2"></i>Se connecter
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .form-control {
+        padding: 14px 16px;
+        border-radius: 12px;
+        border: 2px solid #e5e7eb;
+        font-size: 1rem;
+        transition: all 0.3s;
+    }
+
+    .form-control:focus {
+        border-color: #8B5CF6;
+        box-shadow: 0 0 0 0.3rem rgba(139, 92, 246, 0.15);
+    }
+
+    .form-label {
+        color: #4b5563;
+        font-size: 0.95rem;
+        display: block;
+        margin-bottom: 8px;
+    }
+</style>
+{% endblock %}

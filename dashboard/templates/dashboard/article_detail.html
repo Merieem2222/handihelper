@@ -1,0 +1,187 @@
+{% extends 'dashboard/base.html' %}
+
+{% block title %}{{ article.titre }} - HandiHelper{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Bouton retour -->
+    <div class="mb-4">
+        <a href="{% url 'articles' %}" class="btn btn-outline-primary">
+            <i class="fas fa-arrow-left me-2"></i>Retour aux articles
+        </a>
+    </div>
+
+    <!-- Article -->
+    <div class="glass-card p-4">
+        <!-- En-tête -->
+        <div class="mb-4">
+            {% if article.categorie %}
+            <span class="badge" style="background: {{ article.categorie.couleur }}; color: white;">
+                {{ article.categorie.nom }}
+            </span>
+            {% endif %}
+
+            <h1 class="mt-3 gradient-text fw-bold">{{ article.titre }}</h1>
+
+            <div class="d-flex align-items-center mt-3 text-muted">
+                <div class="d-flex align-items-center me-4">
+                    <i class="fas fa-user-circle me-2"></i>
+                    <span>{{ article.auteur.username|default:"Équipe HandiHelper" }}</span>
+                </div>
+                <div class="d-flex align-items-center me-4">
+                    <i class="far fa-clock me-2"></i>
+                    <span>{{ article.date_publication|date:"d/m/Y" }}</span>
+                </div>
+                <div class="d-flex align-items-center me-4">
+                    <i class="far fa-eye me-2"></i>
+                    <span>{{ article.vues }} vues</span>
+                </div>
+                <div class="d-flex align-items-center">
+                    <i class="far fa-heart me-2"></i>
+                    <span>{{ article.likes }} likes</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image -->
+        {% if article.get_image_url %}
+        <div class="mb-4 text-center">
+            <img src="{{ article.get_image_url }}"
+                 alt="{{ article.titre }}"
+                 class="img-fluid rounded"
+                 style="max-height: 400px; object-fit: cover;">
+        </div>
+        {% endif %}
+
+        <!-- Résumé -->
+        {% if article.resume %}
+        <div class="alert alert-info mb-4">
+            <h5><i class="fas fa-info-circle me-2"></i>En résumé</h5>
+            <p class="mb-0">{{ article.resume }}</p>
+        </div>
+        {% endif %}
+
+        <!-- Contenu -->
+        <div class="article-content mb-4">
+            {{ article.contenu|linebreaks }}
+        </div>
+
+        <!-- Actions -->
+        <div class="d-flex justify-content-between align-items-center border-top pt-4">
+            <div>
+                <a href="{% url 'ajouter_favori' 'article' article.id %}"
+                   class="btn btn-outline-danger">
+                    <i class="far fa-heart me-2"></i>Ajouter aux favoris
+                </a>
+            </div>
+            <div class="text-muted">
+                <i class="fas fa-clock me-1"></i>Temps de lecture : {{ article.temps_lecture }} min
+            </div>
+        </div>
+    </div>
+
+    <!-- Articles similaires -->
+    {% if articles_similaires %}
+    <div class="mt-5">
+        <h3 class="gradient-text fw-bold mb-4">
+            <i class="fas fa-book-open me-2"></i>Articles similaires
+        </h3>
+        <div class="row g-4">
+            {% for article_sim in articles_similaires %}
+            <div class="col-md-4">
+                <div class="glass-card h-100">
+                    {% if article_sim.get_image_url %}
+                    <div style="height: 150px; overflow: hidden; border-radius: 10px 10px 0 0;">
+                        <img src="{{ article_sim.get_image_url }}"
+                             alt="{{ article_sim.titre }}"
+                             style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    {% endif %}
+                    <div class="p-3">
+                        <h6>{{ article_sim.titre|truncatechars:60 }}</h6>
+                        <a href="{% url 'article_detail' article_sim.slug %}"
+                           class="btn btn-sm btn-gradient w-100 mt-2">
+                            Lire l'article
+                        </a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+</div>
+<!-- Section commentaires (à ajouter avant la fermeture du container) -->
+<div class="glass-card p-4 mt-4">
+    <h3 class="gradient-text fw-bold mb-4">
+        <i class="fas fa-comments me-2"></i>Commentaires ({{ article.commentaires.count }})
+    </h3>
+
+    <!-- Formulaire d'ajout de commentaire -->
+    {% if user.is_authenticated %}
+    <form method="post" action="{% url 'ajouter_commentaire' article.slug %}" class="mb-4">
+        {% csrf_token %}
+        <div class="mb-3">
+            <textarea name="contenu" class="form-control" rows="3"
+                      placeholder="Partagez votre expérience ou posez une question..."></textarea>
+        </div>
+        <div class="d-flex justify-content-between">
+            <div>
+                <small class="text-muted">Votre commentaire sera visible après modération.</small>
+            </div>
+            <button type="submit" class="btn btn-gradient btn-sm">
+                <i class="fas fa-paper-plane me-1"></i>Publier
+            </button>
+        </div>
+    </form>
+    {% else %}
+    <div class="alert alert-info">
+        <a href="{% url 'login' %}?next={{ request.path }}">Connectez-vous</a> pour ajouter un commentaire.
+    </div>
+    {% endif %}
+
+    <!-- Liste des commentaires -->
+    {% for commentaire in article.commentaires.all %}
+    {% if commentaire.approuve %}
+    <div class="border-bottom pb-3 mb-3">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+            <strong>{{ commentaire.utilisateur.username }}</strong>
+            <small class="text-muted">{{ commentaire.date_creation|timesince }}</small>
+        </div>
+        <p class="mb-2">{{ commentaire.contenu }}</p>
+        {% if commentaire.note %}
+        <div class="text-warning">
+            {% for i in "12345" %}
+                {% if forloop.counter <= commentaire.note %}
+                ★
+                {% else %}
+                ☆
+                {% endif %}
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+    {% endif %}
+    {% empty %}
+    <p class="text-muted text-center py-3">Aucun commentaire pour le moment. Soyez le premier !</p>
+    {% endfor %}
+</div>
+
+<!-- Bouton modifier (pour admin/auteur) -->
+{% if user.is_staff or user == article.auteur %}
+<div class="mt-3">
+    <a href="{% url 'modifier_article' article.slug %}" class="btn btn-outline-warning">
+        <i class="fas fa-edit me-2"></i>Modifier cet article
+    </a>
+</div>
+{% endif %}
+<style>
+.article-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+.article-content p {
+    margin-bottom: 1.5rem;
+}
+</style>
+{% endblock %}

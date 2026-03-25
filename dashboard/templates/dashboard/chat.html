@@ -1,0 +1,488 @@
+{% extends 'dashboard/base.html' %}
+{% load static %}
+
+{% block title %}HandiBot - Votre Assistant IA{% endblock %}
+
+{% block extra_css %}
+<style>
+    .chat-container {
+        height: 70vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .messages-area {
+        flex: 1;
+        overflow-y: auto;
+        background: rgba(249, 250, 251, 0.8);
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 15px;
+        max-height: 400px;
+    }
+
+    .message {
+        max-width: 80%;
+        margin-bottom: 15px;
+        padding: 15px;
+        border-radius: 20px;
+        position: relative;
+    }
+
+    .user-message {
+        background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+        color: white;
+        margin-left: auto;
+        border-bottom-right-radius: 5px;
+    }
+
+    .bot-message {
+        background: white;
+        border: 1px solid rgba(0,0,0,0.1);
+        margin-right: auto;
+        border-bottom-left-radius: 5px;
+    }
+
+    .quick-question {
+        background: rgba(139, 92, 246, 0.1);
+        border: 2px dashed #8B5CF6;
+        border-radius: 15px;
+        padding: 15px;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+    .quick-question:hover {
+        background: rgba(139, 92, 246, 0.2);
+        transform: scale(1.02);
+    }
+
+    .message-content {
+        white-space: pre-line;
+        line-height: 1.6;
+    }
+
+    .thinking {
+        opacity: 0.7;
+        font-style: italic;
+    }
+
+    #userInput:focus {
+        border-color: #8B5CF6;
+        box-shadow: 0 0 0 0.25rem rgba(139, 92, 246, 0.25);
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row">
+        <div class="col-lg-12">
+            <div class="glass-card p-4">
+                <div class="d-flex align-items-center mb-4">
+                    <div class="rounded-circle bg-gradient p-3 me-3">
+                        <i class="fas fa-robot fa-2x text-white"></i>
+                    </div>
+                    <div>
+                        <h2 class="gradient-text fw-bold mb-1">HandiBot</h2>
+                        <p class="text-muted mb-0">Votre assistant IA spécialisé</p>
+                    </div>
+                    <div class="ms-auto">
+                        <span class="badge bg-success">
+                            <i class="fas fa-circle me-1"></i>En ligne
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Chat Area -->
+                <div class="chat-container">
+                    <div class="messages-area" id="messagesArea">
+                        <!-- Message de bienvenue -->
+                        <div class="message bot-message">
+                            <div class="d-flex align-items-center mb-2">
+                                <div class="rounded-circle bg-secondary p-1 me-2">
+                                    <i class="fas fa-robot text-white"></i>
+                                </div>
+                                <strong>HandiBot</strong>
+                                <small class="text-muted ms-2">10:50</small>
+                            </div>
+                            <div class="message-content">
+                                Bonjour ! Je suis HandiBot, votre assistant personnel.
+                                Je suis spécialisé dans l'accompagnement des enfants handicapés.
+                                Comment puis-je vous aider aujourd'hui ?
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Questions -->
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-3">
+                            <div class="quick-question text-center" onclick="sendQuickQuestion('Santé')">
+                                <i class="fas fa-heartbeat fa-2x mb-2 gradient-text"></i>
+                                <h6>Santé</h6>
+                                <small>Vaccins, bilans, urgences</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="quick-question text-center" onclick="sendQuickQuestion('Activités')">
+                                <i class="fas fa-gamepad fa-2x mb-2 gradient-text"></i>
+                                <h6>Activités</h6>
+                                <small>Jeux adaptés, motricité</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="quick-question text-center" onclick="sendQuickQuestion('Nutrition')">
+                                <i class="fas fa-utensils fa-2x mb-2 gradient-text"></i>
+                                <h6>Nutrition</h6>
+                                <small>Alimentation adaptée</small>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="quick-question text-center" onclick="sendQuickQuestion('Aides financières')">
+                                <i class="fas fa-hand-holding-usd fa-2x mb-2 gradient-text"></i>
+                                <h6>Aides</h6>
+                                <small>Financières, matériel</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Input Area -->
+                    <div class="input-group">
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Posez votre question à HandiBot..."
+                               id="userInput"
+                               autocomplete="off">
+                        <button class="btn btn-gradient" onclick="sendMessage()" id="sendButton">
+                            <i class="fas fa-paper-plane"></i> Envoyer
+                        </button>
+                    </div>
+                    <small class="text-muted mt-2 d-block">
+                        Essayez : "calendrier vaccinal" ou "rendez-vous médicaux"
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// ========== FONCTIONS PRINCIPALES ==========
+
+// 1. Envoyer un message au serveur Django
+function sendMessage() {
+    const input = document.getElementById('userInput');
+    const message = input.value.trim();
+
+    if (!message) {
+        alert("Veuillez taper une question !");
+        input.focus();
+        return;
+    }
+
+    // Désactiver le bouton pendant l'envoi
+    const sendButton = document.getElementById('sendButton');
+    sendButton.disabled = true;
+    sendButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Envoi...';
+
+    // Afficher le message de l'utilisateur
+    addMessage(message, true);
+    input.value = '';
+
+    // Afficher "HandiBot réfléchit..."
+    addThinkingIndicator();
+
+    // Envoyer la requête au serveur Django
+    fetch('/api/chat/', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+            'X-CSRFToken': getCSRFToken()
+        },
+        body: JSON.stringify({ message: message })
+    })
+    .then(response => {
+        if (!response.ok) {
+            throw new Error(`Erreur serveur: ${response.status}`);
+        }
+        return response.json();
+    })
+    .then(data => {
+        // Supprimer l'indicateur "réfléchit"
+        removeThinkingIndicator();
+
+        // Réactiver le bouton
+        sendButton.disabled = false;
+        sendButton.innerHTML = '<i class="fas fa-paper-plane"></i> Envoyer';
+
+        // Afficher la réponse du serveur
+        if (data.success) {
+            addMessage(data.response, false, data.timestamp);
+        } else {
+            addMessage(`❌ Erreur: ${data.error || 'Réponse invalide du serveur'}`, false);
+        }
+    })
+    .catch(error => {
+        // Gestion des erreurs
+        removeThinkingIndicator();
+        sendButton.disabled = false;
+        sendButton.innerHTML = '<i class="fas fa-paper-plane"></i> Envoyer';
+
+        console.error('Erreur:', error);
+
+        // Message d'erreur utilisateur
+        addMessage(`⚠️ Problème de connexion. Vérifiez que le serveur Django est démarré.<br><br>Erreur technique: ${error.message}`, false);
+
+        // Astuce de dépannage
+        setTimeout(() => {
+            addMessage(`💡 Astuce: Ouvrez un terminal et tapez "python manage.py runserver"`, false);
+        }, 1000);
+    });
+}
+
+// 2. Envoyer une question rapide
+function sendQuickQuestion(category) {
+    const questions = {
+        'Santé': 'Quel est le calendrier vaccinal adapté pour mon enfant ?',
+        'Activités': 'Quels jeux adaptés pour développer la motricité fine ?',
+        'Nutrition': 'Mon enfant a des difficultés à avaler, que faire ?',
+        'Aides financières': 'Quelles aides financières puis-je obtenir ?'
+    };
+
+    document.getElementById('userInput').value = questions[category];
+    document.getElementById('userInput').focus();
+
+    // Optionnel: envoyer automatiquement
+    // sendMessage();
+}
+
+// 3. Ajouter un message dans le chat
+function addMessage(text, isUser, timestamp = null) {
+    const area = document.getElementById('messagesArea');
+
+    // Générer un timestamp si non fourni
+    if (!timestamp) {
+        const now = new Date();
+        timestamp = now.getHours().toString().padStart(2, '0') + ':' +
+                    now.getMinutes().toString().padStart(2, '0');
+    }
+
+    // Créer l'élément message
+    const messageDiv = document.createElement('div');
+    messageDiv.className = `message ${isUser ? 'user-message' : 'bot-message'}`;
+
+    // Formater le texte (conserver les sauts de ligne)
+    const formattedText = text.replace(/\n/g, '<br>');
+
+    // HTML du message
+    messageDiv.innerHTML = `
+        <div class="d-flex align-items-center mb-2">
+            <div class="rounded-circle ${isUser ? 'bg-gradient' : 'bg-secondary'} p-1 me-2">
+                <i class="fas ${isUser ? 'fa-user' : 'fa-robot'} text-white"></i>
+            </div>
+            <strong>${isUser ? 'Vous' : 'HandiBot'}</strong>
+            <small class="text-muted ms-2">${timestamp}</small>
+        </div>
+        <div class="message-content">
+            ${formattedText}
+        </div>
+    `;
+
+    // Ajouter au chat avec animation
+    area.appendChild(messageDiv);
+
+    // Scroll vers le bas
+    area.scrollTop = area.scrollHeight;
+
+    // Animation d'apparition
+    messageDiv.style.opacity = '0';
+    messageDiv.style.transform = 'translateY(10px)';
+
+    setTimeout(() => {
+        messageDiv.style.transition = 'opacity 0.3s, transform 0.3s';
+        messageDiv.style.opacity = '1';
+        messageDiv.style.transform = 'translateY(0)';
+    }, 10);
+}
+
+// 4. Afficher "HandiBot réfléchit..."
+function addThinkingIndicator() {
+    const area = document.getElementById('messagesArea');
+
+    const thinkingDiv = document.createElement('div');
+    thinkingDiv.className = 'message bot-message thinking';
+    thinkingDiv.id = 'thinkingIndicator';
+
+    const now = new Date();
+    const timestamp = now.getHours().toString().padStart(2, '0') + ':' +
+                      now.getMinutes().toString().padStart(2, '0');
+
+    thinkingDiv.innerHTML = `
+        <div class="d-flex align-items-center mb-2">
+            <div class="rounded-circle bg-secondary p-1 me-2">
+                <i class="fas fa-robot text-white"></i>
+            </div>
+            <strong>HandiBot</strong>
+            <small class="text-muted ms-2">${timestamp}</small>
+        </div>
+        <div class="message-content">
+            <i class="fas fa-spinner fa-spin me-2"></i>Je réfléchis à votre question...
+        </div>
+    `;
+
+    area.appendChild(thinkingDiv);
+    area.scrollTop = area.scrollHeight;
+}
+
+// 5. Supprimer l'indicateur "réfléchit"
+function removeThinkingIndicator() {
+    const thinkingDiv = document.getElementById('thinkingIndicator');
+    if (thinkingDiv) {
+        thinkingDiv.remove();
+    }
+}
+
+// 6. Obtenir le token CSRF (sécurité Django)
+function getCSRFToken() {
+    const name = 'csrftoken';
+    let cookieValue = null;
+
+    if (document.cookie && document.cookie !== '') {
+        const cookies = document.cookie.split(';');
+
+        for (let i = 0; i < cookies.length; i++) {
+            const cookie = cookies[i].trim();
+
+            if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                break;
+            }
+        }
+    }
+
+    return cookieValue;
+}
+
+// 7. Test direct du backend (pour débogage)
+function testBackendConnection() {
+    console.log('🔍 Test de connexion au backend...');
+
+    fetch('/api/chat/', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({message: 'test de connexion'})
+    })
+    .then(response => {
+        console.log('Status HTTP:', response.status);
+        return response.json();
+    })
+    .then(data => {
+        console.log('✅ Backend fonctionnel:', data);
+
+        if (data.success) {
+            addMessage('✅ Connexion au serveur réussie !', false);
+        }
+    })
+    .catch(error => {
+        console.error('❌ Backend inaccessible:', error);
+        addMessage('❌ Serveur Django non détecté. Lancez "python manage.py runserver"', false);
+    });
+}
+
+// ========== INITIALISATION ==========
+
+// 8. Quand la page est chargée
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('🚀 Chat HandiBot initialisé');
+
+    // Focus sur le champ de saisie
+    const input = document.getElementById('userInput');
+    input.focus();
+
+    // Envoyer avec la touche Entrée
+    input.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+            e.preventDefault();
+            sendMessage();
+        }
+    });
+
+    // Test automatique du backend (optionnel - décommentez si besoin)
+    // setTimeout(testBackendConnection, 1000);
+
+    // Ajouter un message d'aide après 3 secondes
+    setTimeout(() => {
+        if (document.getElementById('messagesArea').children.length <= 1) {
+            addMessage('💡 Tapez votre question ou cliquez sur un des boutons ci-dessus.', false);
+        }
+    }, 3000);
+});
+
+// 9. Fonction de débogage accessible depuis la console
+window.debugChat = {
+    test: testBackendConnection,
+    clear: function() {
+        document.getElementById('messagesArea').innerHTML = `
+            <div class="message bot-message">
+                <div class="d-flex align-items-center mb-2">
+                    <div class="rounded-circle bg-secondary p-1 me-2">
+                        <i class="fas fa-robot text-white"></i>
+                    </div>
+                    <strong>HandiBot</strong>
+                    <small class="text-muted ms-2">10:50</small>
+                </div>
+                <div class="message-content">
+                    👋 Bonjour ! Je suis HandiBot, votre assistant personnel.
+                </div>
+            </div>
+        `;
+    },
+    simulate: function(question) {
+        document.getElementById('userInput').value = question;
+        sendMessage();
+    }
+};
+</script>
+
+<!-- Styles additionnels -->
+<style>
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .message {
+        animation: fadeIn 0.3s ease-out;
+    }
+
+    .fa-spinner {
+        animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+
+    .btn-gradient:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+
+    #messagesArea::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    #messagesArea::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+    }
+
+    #messagesArea::-webkit-scrollbar-thumb {
+        background: #8B5CF6;
+        border-radius: 10px;
+    }
+</style>
+{% endblock %}

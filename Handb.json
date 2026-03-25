@@ -1,0 +1,1127 @@
+{
+  "module": "SANTÉ",
+  "description": "Suivi médical, urgences, prévention et soins quotidiens pour enfants handicapés",
+  "nombre_questions": 160,
+  "questions": [
+    {
+      "id": "SANTE-001",
+      "question": "Mon enfant paralysé a de la fièvre à 39°C, que faire en urgence ?",
+      "reponse": "PROTOCOLE FIÈVRE URGENT :\n1. Desserrer les vêtements\n2. Température pièce à 19-20°C\n3. Paracétamol selon poids : 15mg/kg (ex: 20kg = 300mg)\n4. Hydratation petites gorgées eau fraîche\n5. Surveiller toutes les 30 minutes\nURGENCE ABSOLUE si :\n- Fièvre >40°C\n- Raideur nuque\n- Difficultés respiratoires\n- Enfant ne réagit plus",
+      "tags": ["fièvre", "urgence", "soins"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-002",
+      "question": "Signes d'infection urinaire chez enfant non verbal ?",
+      "reponse": "SIGNES D'ALERTE :\n• Odeur urine forte anormale\n• Urines troubles/sanglantes\n• Fièvre sans cause\n• Spasmes augmentés\n• Transpiration excessive\n• Irritabilité inhabituelle\n• Refus alimentaire\nCONDUITE :\n• Recueillir urines pour analyse\n• Consulter sous 24h\n• Hydratation renforcée",
+      "tags": ["infection", "urinaire", "symptômes"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-003",
+      "question": "Que faire en cas d'étouffement avec enfant paralysé ?",
+      "reponse": "PROTOCOLE ÉTOUFFEMENT :\n1. Appeler le 15 immédiatement\n2. Basculer tête en avant si possible\n3. 5 tapes entre omoplates\n4. Si obstruction persiste :\n   - Compression abdominale adaptée\n   - Ou manœuvre spéciale selon handicap\n5. Vérifier bouche après chaque tentative\nNE PAS faire :\n- Doigt dans bouche si pas visible\n- Suspendre par pieds\nPosition sécurisée en attendant secours",
+      "tags": ["étouffement", "urgence", "premiers secours"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-004",
+      "question": "Crise d'épilepsie : procédure à suivre ?",
+      "reponse": "PENDANT LA CRISE :\n1. NOTER l'heure de début\n2. PROTÉGER : coussins autour tête\n3. COULER sur côté (position latérale)\n4. DÉGAGER espace autour\n5. NE PAS mettre objet dans bouche\n6. NE PAS tenir fermement\n7. NOTER durée et manifestations\nAPRÈS LA CRISE :\n- Rester avec l'enfant\n- Vérifier respiration\n- Appeler urgence si :\n  • Première crise\n  • Durée >5 minutes\n  • Crises rapprochées\n  • Difficultés respiratoires",
+      "tags": ["épilepsie", "crise", "urgence"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-005",
+      "question": "Enfant en fauteuil fait un malaise, que faire ?",
+      "reponse": "MALAISE EN FAUTEUIL :\n1. Vérifier conscience : appeler nom, stimulation douce\n2. Si inconscient :\n   - Basculer fauteuil en arrière\n   - Ou sortir délicatement au sol\n   - Position latérale de sécurité\n   - Appeler le 15\n3. Si conscient mais pâle :\n   - Surcharger fauteuil en arrière\n   - Desseriner vêtements\n   - Parler calmement\n   - Couvrir si frissons\n4. Rechercher cause :\n   - Hypoglycémie\n   - Douleur aiguë\n   - Problème respiratoire\n   - Médicaments récents",
+      "tags": ["malaise", "urgence", "fauteuil"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-006",
+      "question": "Brûlure accidentelle lors des soins, que faire ?",
+      "reponse": "BRÛLURE - PREMIERS GESTES :\n1. REFROIDIR 15-20 minutes sous eau tiède\n2. NE PAS appliquer glaçon\n3. NE PAS percer cloques\n4. NETTOYER doucement au savon\n5. APPLIQUER pansement stérile gras\n6. SURVEILLER signes infection\nCONSULTER URGENCE si :\n- Brûlure visage/mains/organes génitaux\n- Surface > pièce de 1€\n- Brûlure électrique/chimique\n- Enfant fiévreux ensuite\nCRÈME À ÉVITER : Biafine sur brûlure récente",
+      "tags": ["brûlure", "accident", "soins"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-007",
+      "question": "Chute du fauteuil, procédure de vérification ?",
+      "reponse": "APRÈS CHUTE :\n1. NE PAS bouger immédiatement\n2. PARLER à l'enfant, évaluer conscience\n3. DEMANDER de bouger doigts/orteils\n4. VÉRIFIER :\n   - Douleurs cervicales/dos\n   - Membres déformés\n   - Coupures/contusions\n5. Si conscient et pas douleur intense :\n   - Relever progressivement\n   - 2 personnes minimum\n   - Soutien tête/dos\n6. CONSULTER si :\n   - Perte connaissance même brève\n   - Douleur persistante\n   - Difficultés à bouger\n   - Vomissements\n7. NOTER circonstances chute",
+      "tags": ["chute", "accident", "fauteuil"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-008",
+      "question": "Difficultés respiratoires soudaines, comment réagir ?",
+      "reponse": "DÉTRESSE RESPIRATOIRE :\nSIGNES :\n• Respiration rapide/sifflante\n• Battements narines\n• Tirage (creux entre côtes)\n• Cyanose (lèvres bleues)\n• Agitation/angoisse\nACTION IMMÉDIATE :\n1. Appeler le 15\n2. Asseoir semi-incliné\n3. Dégager voies aériennes\n4. Oxygène si disponible\n5. Ne pas donner à boire/manger\nCAUSES POSSIBLES :\n- Fausse route\n- Infection pulmonaire\n- Crise d'asthme\n- Réaction allergique\n- Corps étranger",
+      "tags": ["respiration", "urgence", "détresse"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-009",
+      "question": "Saignement important, comment stopper ?",
+      "reponse": "HÉMORRAGIE :\n1. COMPRIMER avec compresse/stérile\n2. SURÉLEVER membre si possible\n3. MAINTENIR compression 10min\n4. NE PAS faire garrot sauf formation\n5. Si saignement persiste :\n   - Recompresser\n   - Appeler secours\n6. Pour saignement nez :\n   - Pencher tête en avant\n   - Pincer narines 10min\n   - Glace sur nuque\nCONSULTER si :\n- Saignement ne s'arrête pas\n- Perte de conscience\n- Pâleur/faiblesse\n- Morsure animale/humaine",
+      "tags": ["saignement", "urgence", "blessure"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-010",
+      "question": "Que mettre dans la trousse d'urgence pour déplacement ?",
+      "reponse": "TROUSSE URGENCE COMPLÈTE :\n1. MÉDICAMENTS :\n   - Antidouleur pédiatrique\n   - Anti-fièvre\n   - Antihistaminique si allergies\n   - Médicaments habituels (3 jours)\n2. MATÉRIEL :\n   - Compresses stériles\n   - Sparadrap hypoallergénique\n   - Ciseaux à bout rond\n   - Pansements diverses tailles\n   - Gants jetables\n   - Couverture de survie\n   - Masque de poche\n3. DOCUMENTS :\n   - Copie ordonnances\n   - Carte groupe sanguin\n   - Contacts urgents\n   - Dossier médical synthèse\n4. SPÉCIFIQUE :\n   - Seringues pour médicaments\n   - Matériel sondage si besoin\n   - Protection escarres",
+      "tags": ["trousse", "urgence", "déplacement"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-011",
+      "question": "Réaction allergique grave, comment reconnaître ?",
+      "reponse": "CHOC ANAPHYLACTIQUE - SIGNES :\nDÉBUT RAPIDE (5-30 min après contact) :\n• Démangeaisons/urticaire\n• Gonflement visage/lèvres/langue\n• Difficultés respiratoires\n• Voix rauque\n• Toux sifflante\n• Nausées/vomissements\n• Pâleur/faiblesse\n• Perte connaissance\nACTION :\n1. Appeler le 15 immédiatement\n2. Si stylo adrenaline prescrit : INJECTER\n3. Allonger jambes surélevées\n4. Surveiller respiration\n5. Préparer informations :\n   - Allergène possible\n   - Heure contact\n   - Traitements donnés\nPRÉVENTION :\n- Porter bracelet d'alerte\n- Avoir stylo sur soi\n- Informer entourage",
+      "tags": ["allergie", "choc", "urgence"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-012",
+      "question": "Enfant paralysé ne répond plus, que faire ?",
+      "reponse": "INCONSCIENCE - PROCÉDURE :\n1. VÉRIFIER sécurité environnement\n2. APPELER nom + stimulation douce\n3. Si pas réponse : Appeler le 15\n4. VÉRIFIER respiration :\n   - Regarder poitrine\n   - Écouter bruits\n   - Sentir souffle\n5. Si respire :\n   - Position latérale sécurité adaptée\n   - Surveiller en attendant secours\n6. Si ne respire pas :\n   - Commencer réanimation\n   - 30 compressions thoraciques\n   - 2 insufflations si formé\n7. NOTER heure début\nNE PAS :\n- Donner à boire\n- Mettre en position assise\n- Laisser seul",
+      "tags": ["inconscience", "urgence", "réanimation"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-013",
+      "question": "Douleur abdominale intense, causes possibles ?",
+      "reponse": "DOULEUR ABDOMINALE URGENTE :\nCAUSES SPÉCIFIQUES ENFANT HANDICAPÉ :\n1. CONSTIPATION SÉVÈRE\n   - Pas selles >5 jours\n   - Abdomen dur/distendu\n   - Vomissements\n2. INFECTION URINAIRE HAUTE\n   - Fièvre élevée\n   - Douleur reins\n   - Frissons\n3. INVAGINATION INTESTINALE\n   - Crises douleurs paroxystiques\n   - Vomissements\n   - Selles 'gelée de groseille'\n4. OCCLUSION INTESTINALE\n   - Arrêt gaz/selles\n   - Vomissements bilieux\n   - Ballonnement\n5. APPENDICITE\n   - Douleur fosse iliaque droite\n   - Fièvre modérée\n   - Refus alimentaire\nCONSULTATION IMMÉDIATE pour toute douleur intense + fièvre",
+      "tags": ["douleur", "abdomen", "urgence"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-014",
+      "question": "Température ambiante idéale pour enfant peu mobile ?",
+      "reponse": "THERMORÉGULATION - RECOMMANDATIONS :\n• PIÈCE : 18-20°C jour / 16-18°C nuit\n• HYGROMÉTRIE : 50-60%\n• SURVEILLER signes :\n   - Transpiration nuque/dos\n   - Mains/pieds froids\n   - Rougeurs visage\n• ADAPTER vêtements :\n   - Couches multiples plutôt qu'épais\n   - Matières respirantes (coton)\n   - Éviter synthétique\n• EN ÉTÉ :\n   - Ventilation sans courant d'air\n   - Linges humides sur fauteuil\n   - Bains tièdes fréquents\n• EN HIVER :\n   - Protéger extrémités\n   - Couverture légère\n   - Surveiller escarres par compression",
+      "tags": ["température", "confort", "environnement"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-015",
+      "question": "Comment transporter en urgence à l'hôpital ?",
+      "reponse": "TRANSPORT URGENCE - ORGANISATION :\n1. AVANT DÉPART :\n   • Prendre dossier médical\n   • Médicaments habituels\n   • Affaires personnelles (2-3 jours)\n   • Chargeurs appareils\n   • Carnet de santé\n2. DANS VOITURE :\n   • Si fauteuil : système de fixation\n   • Si pas possible : allonger sur banquette\n   • 2 adultes si possible\n   • Couverture\n3. APPEL SAMU si :\n   • État instable\n   • Besoin de soins pendant trajet\n   • Distance importante\n4. ARRIVÉE HÔPITAL :\n   • Donner informations succinctes\n   • Liste médicamenteuse\n   • Derniers événements\n5. RESTER avec enfant si possible",
+      "tags": ["transport", "urgence", "hôpital"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-016",
+      "question": "Enfant sous respirateur, panne électrique que faire ?",
+      "reponse": "PANNE RESPIRATEUR - PROCÉDURE :\n1. NE PAS PANIQUER\n2. PASSER sur batterie si disponible\n3. VÉRIFIER branchements\n4. SI panne totale :\n   • Utiliser ballon auto-remplisseur (Ambu)\n   • Fréquence : 12-20 insufflations/min\n   • Volume : juste soulèvement thorax\n5. APPELER assistance technique\n6. SI déplacement nécessaire :\n   • Transporter avec ballon\n   • Avoir oxygène portable\n7. PRÉVENTION :\n   • Batterie chargée\n   • Double équipement si possible\n   • Générateur de secours\n   • Formation entourage\nNUMÉROS : Assistance respiratoire 24h/24",
+      "tags": ["respirateur", "panne", "urgence"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-017",
+      "question": "Brassard tension artérielle pour enfant paralysé ?",
+      "reponse": "MESURE TA ADAPTÉE :\n• BRASSARD :\n   - Largeur = 40% circonférence bras\n   - Longueur = 80-100% circonférence\n• POSITION :\n   - Bras au niveau cœur\n   - Support si faiblesse\n   - Pas sur membre spastique\n• FRÉQUENCE :\n   - Selon prescription\n   - Même heure chaque jour\n   - Avant/après médicaments\n• VALEURS NORMAUX :\n   - 2-6 ans : 95-110/60-70\n   - 7-12 ans : 100-120/65-75\n   - 13-18 ans : 110-135/70-85\n• SIGNES HYPOTENSION :\n   - Vertiges au lever\n   - Fatigue excessive\n   - Pâleur\nCONSULTER si variations importantes",
+      "tags": ["tension", "surveillance", "mesure"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-018",
+      "question": "Comment gérer fracture chez enfant ostéoporotique ?",
+      "reponse": "FRACTURE OSTÉOPOROSE :\nCARACTÉRISTIQUES :\n• Peu ou pas de traumatisme\n• Douleur disproportionnée\n• Difficulté à bouger membre\n• Gonflement/ecchymose\n• Déformation possible\nCONDUITE :\n1. IMMOBILISER sans forcer\n2. GLACE localement\n3. CONSULTER radiologie\n4. TRAITEMENT :\n   - Réduction si nécessaire\n   - Plâtre/attelle légère\n   - Antidouleur adapté\n   - Vitamine D/Calcium\n5. RÉADAPTATION :\n   - Kiné douce précoce\n   - Reprise charge progressive\n   - Surveillance consolidation\nPRÉVENTION :\n- Apports calciques suffisants\n- Vitamine D régulière\n- Prévention chutes\n- Biphosphonates si prescrits",
+      "tags": ["fracture", "ostéoporose", "urgence"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-019",
+      "question": "Piqûre d'insecte avec œdème important, danger ?",
+      "reponse": "RÉACTION PIQÛRE :\nNORMALE :\n• Rougeur locale <10cm\n• Démangeaisons\n• Gonflement modéré\nANORMALE (consulter) :\n• Œdème >10cm\n• Propagation rapide\n• Atteinte visage/cou\n• Signes généraux :\n  - Fièvre\n  - Douleurs articulaires\n  - Fatigue\n• Signes ALLERGIE (urgence) :\n  - Difficultés respiratoires\n  - Œdème gorge/langue\n  - Urticaire généralisé\nTRAITEMENT LOCAL :\n• Désinfecter\n• Glace 10min\n• Antihistaminique si prescrit\n• Surveillance 48h\nÉVITER grattage",
+      "tags": ["piqûre", "allergie", "œdème"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-020",
+      "question": "Intoxication médicamenteuse accidentelle, procédure ?",
+      "reponse": "INTOXICATION - ACTION :\n1. APPELER Centre Anti-Poison (04 72 11 69 11)\n2. INFORMER :\n   • Produit ingéré\n   • Quantité approximative\n   • Heure ingestion\n   • Âge/poids enfant\n   • Symptômes actuels\n3. NE PAS faire vomir\n4. NE PAS donner lait/boisson\n5. AMENER emballage médicament\n6. SURVEILLER :\n   • Somnolence/agitation\n   • Vomissements\n   • Pupilles dilatées/rétrécies\n7. Aller aux urgences si :\n   • Trouble conscience\n   • Difficultés respiratoires\n   • Convulsions\nPRÉVENTION :\n• Médicaments hors portée\n• Pilulier sécurisé\n• Double vérification doses",
+      "tags": ["intoxication", "médicament", "urgence"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-021",
+      "question": "Comment refroidir en cas de coup de chaleur ?",
+      "reponse": "COUP CHALEUR - TRAITEMENT :\nSIGNES :\n• Température >40°C\n• Peau chaude/rouge/sèche\n• Maux de tête\n• Nausées/vomissements\n• Confusion/agitation\n• Perte conscience\nACTION :\n1. Appeler le 15\n2. DÉPLACER à l'ombre/frais\n3. DÉSHABILLER\n4. REFROIDIR :\n   - Linges humides sur corps\n   - Ventilation manuelle\n   - Ne pas immerger eau froide\n5. HYDRATATION si conscient\n6. SURVEILLER température\nPRÉVENTION :\n• Limiter sorties 11h-16h\n• Vêtements clairs/ample\n• Hydratation régulière\n• Climatisation/ventilateur\n• Bains tièdes fréquents",
+      "tags": ["chaleur", "coup chaud", "urgence"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-022",
+      "question": "Sonde urinaire bloquée, solution immédiate ?",
+      "reponse": "SONDE BLOQUÉE - ACTIONS :\n1. VÉRIFIER :\n   • Plis dans tuyau\n   • Poche trop pleine\n   • Position enfant\n2. CHANGER position :\n   • Sur le côté\n   • Assis plus droit\n3. LAVER main propre avec :\n   • Eau stérile tiède\n   • Seringue 20ml\n   • Instiller doucement\n4. NE PAS tirer fort\n5. SI persiste :\n   • Appeler infirmier/urologue\n   • Changer sonde si nécessaire\nPRÉVENTION :\n• Hydratation suffisante\n• Rinçages réguliers\n• Position correcte\n• Surveillance urines troubles\nCONSULTER si :\n• Douleurs abdominales\n• Fièvre\n• Pas urine >8h",
+      "tags": ["sonde", "urinaire", "urgence"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-023",
+      "question": "Crampes musculaires intenses la nuit, comment soulager ?",
+      "reponse": "CRAMPES NOCTURNES :\nSOULAGEMENT IMMÉDIAT :\n1. ÉTIREMENT doux du muscle\n2. MASSAGE léger\n3. CHALEUR locale (bouillotte)\n4. HYDRATATION petites gorgées\n5. CHANGEMENT position\nPRÉVENTION :\n• Étirements doux avant coucher\n• Hydratation régulière journée\n• Apports magnésium/potassium\n• Équilibre électrolytes\n• Matelas adapté\n• Température chambre correcte\nCAUSES POSSIBLES :\n• Déshydratation\n• Carence minéraux\n• Effet secondaire médicaments\n• Troubles circulatoires\n• Position inadéquate\nCONSULTER si :\n• Crampes très fréquentes\n• Réveils nocturnes systématiques\n• Douleurs persistantes",
+      "tags": ["crampes", "douleur", "nuit"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-024",
+      "question": "Brûlure chimique par produit de soin, que faire ?",
+      "reponse": "BRÛLURE CHIMIQUE :\n1. RETIRER vêtements contaminés\n2. RINCER abondamment 20-30 minutes eau tiède\n3. NE PAS frotter\n4. COUVRIR compresse stérile humide\n5. APPELER Centre Anti-Poison\n6. Aller urgences si :\n   • Surface importante\n   • Visage/yeux atteints\n   • Produit inconnu\n   • Douleur intense\nPRODUITS À RISQUE :\n• Désinfectants concentrés\n• Solutions décapantes\n• Certaines crèmes médicamenteuses\nPRÉVENTION :\n• Étiquettes claires\n• Rangement sécurisé\n• Dilution correcte\n• Gants de protection\nNEUTRALISATION INTERDITE sans avis médical",
+      "tags": ["brûlure", "chimique", "urgence"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-025",
+      "question": "Comment réagir face à une crise dystonique aiguë ?",
+      "reponse": "CRISE DYSTONIQUE :\nMANIFESTATIONS :\n• Contractions musculaires involontaires\n• Postures anormales\n• Douleurs importantes\n• Agitation/angoisse\nACTION :\n1. ASSURER sécurité environnement\n2. NE PAS contrarier mouvements\n3. PARLER calmement\n4. CHALEUR locale si contractures\n5. MASSAGES très doux\n6. POSITION confortable\n7. MÉDICATION si prescrite :\n   • Benzodiazépines\n   • Anticholinergiques\n8. CHRONOMÉTRER durée crise\nCONSULTER si :\n• Première crise\n• Durée >30 minutes\n• Difficultés respiratoires\n• Non réponse traitement habituel\n• État général altéré",
+      "tags": ["dystonie", "crise", "urgence"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-026",
+      "question": "Comment prévenir efficacement les escarres ?",
+      "reponse": "PRÉVENTION ESCARRES COMPLÈTE :\n1. INSPECTION quotidienne :\n• Points d'appui : sacrum, talons, hanches\n• Rougeurs persistantes >30min\n• Chaleur locale\n• Induration/œdème\n2. CHANGEMENTS POSITION :\n• Toutes les 2-3 heures\n• Alterner : dos, côté gauche, droit\n• Positions 30° d'inclinaison\n• Utiliser coussins positionnement\n3. HYGIÈNE :\n• Toilette douce pH neutre\n• Séchage par tamponnement\n• Crème barrière si peau fragile\n• Pas de massage sur zones rouges\n4. SOUTIEN :\n• Matelas à air/gel si risque\n• Protège-talons/coudes\n• Draps sans plis, coton\n• Éviter frottements\n5. NUTRITION :\n• Protéines suffisantes\n• Hydratation correcte\n• Vitamines C, zinc",
+      "tags": ["escarres", "prévention", "soins"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-027",
+      "question": "Calendrier vaccinal adapté paralysie cérébrale ?",
+      "reponse": "VACCINATION ENFANT HANDICAPÉ :\nVACCINS OBLIGATOIRES :\n• Mêmes âges que tout enfant\n• Pas de contre-indication générale\n• Consulter avant si :\n  - État général dégradé\n  - Traitement immunosuppresseur\n  - Épilepsie non contrôlée\nVACCINS RECOMMANDÉS :\n• GRIPPE annuelle (à partir 6 mois)\n• PNEUMOCOQUE (schedule adapté)\n• ROTAVIRUS (selon avis médical)\n• HÉPATITE A si risques\nPRÉCAUTIONS :\n• Vacciner période stable\n• Surveillance réactions\n• Antipyrétique préventif si fièvre habituelle\n• Informer vaccinateur du handicap\n• Carnet de vaccination à jour\nVACCINS ÉVITÉS si :\n• Déficit immunitaire sévère\n• Allergie connue au vaccin",
+      "tags": ["vaccination", "prévention", "calendrier"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-028",
+      "question": "Surveillance croissance enfant peu mobile ?",
+      "reponse": "SUIVI CROISSANCE ADAPTÉ :\n1. POIDS :\n• Mensuel jusqu'à 2 ans\n• Trimestriel 2-6 ans\n• Semestriel >6 ans\n• Balance adaptée si non portant\n• Courbe percentile spécifique\n2. TAILLE :\n• Mesure allongé <2 ans\n• Segments corporels si déformations\n• Rapport poids/taille\n3. PÉRIMÈTRE CRÂNIEN :\n• Mensuel première année\n• Puis trimestriel\n• Surveillance hydrocéphalie\n4. INDICES :\n• IMC adapté (courbes spécialisées)\n• Plis cutanés si obésité risque\n5. SIGNES ALERTE :\n• Cassure courbe poids\n• Prise insuffisante\n• Obésité rapide\nCONSULTATION :\n• Endocrinologue si anomalies\n• Diététicien spécialisé\n• Kiné pour développement",
+      "tags": ["croissance", "surveillance", "mesures"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-029",
+      "question": "Bilan médical annuel, quels examens demander ?",
+      "reponse": "BILAN ANNUELL COMPLET :\n1. MÉDICAL :\n• Examen physique complet\n• Évaluation douleur\n• État cutané\n• Fonctions vitales\n2. PARAMÉDICAL :\n• Kinésithérapie : mobilité, contractures\n• Orthophonie : communication, déglutition\n• Psychomotricité : tonus, schéma corporel\n• Ergothérapie : autonomie\n3. EXAMENS :\n• Prise sang : NFS, CRP, ionogramme\n• Vitamine D, calcium\n• Bilan nutritionnel si nécessaire\n• Échographie reins si sondé\n4. SPÉCIALISTES :\n• Pédiatre/neuropédiatre\n• Chirurgien orthopédique\n• Urologue/néphrologue\n• Ophtalmologiste\n• ORL\n5. MISE À JOUR :\n• Projet de soins\n• Ordonnances\n• Certificats MDPH",
+      "tags": ["bilan", "annuel", "examens"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-030",
+      "question": "Comment prévenir les infections respiratoires ?",
+      "reponse": "PRÉVENTION INFECTIONS RESPIRATOIRES :\n1. VACCINATION :\n• Grippe annuelle\n• Pneumocoque\n• Coqueluche rappel\n2. HYGIÈNE :\n• Lavage mains fréquent\n• Masque en période épidémie\n• Aération pièces\n• Nettoyage équipements\n3. KINÉ RESPIRATOIRE :\n• Drainage si encombrement\n• Exercices respiratoires\n• Mobilisation régulière\n4. POSITIONNEMENT :\n• Position demi-assise si reflux\n• Changes position fréquents\n• Éviter compression thorax\n5. NUTRITION :\n• Hydratation suffisante\n• Vitamines C, D\n• Alimentation équilibrée\n6. ÉVITER :\n• Contact personnes malades\n• Lieux très fréquentés\n• Fumée tabac\n• Air trop sec",
+      "tags": ["infections", "respiratoires", "prévention"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-031",
+      "question": "Surveillance bucco-dentaire spécifique ?",
+      "reponse": "SOINS DENTAIRES ADAPTÉS :\nPROBLÈMES FRÉQUENTS :\n• Caries (médicaments sucrés, reflux)\n• Gingivite (hygiène difficile)\n• Bruxisme (grincements dents)\n• Éruption dentaire retardée\nPRÉVENTION :\n1. HYGIÈNE :\n• Brossage 2x/jour adapté\n• Brosses électriques si possible\n• Compresses si brossage impossible\n• Bains de bouche si autorisés\n2. ALIMENTATION :\n• Limiter sucres\n• Boire eau après médicaments\n• Aliments nettoyants si possible\n3. SUIVI :\n• Dentiste 2x/an\n• Anesthésie générale si nécessaire\n• Radiographies régulières\n4. ÉQUIPEMENTS :\n• Protecteurs dentaires si bruxisme\n• Attelles si déformations\n• Produits fluorés prescrits",
+      "tags": ["dentaire", "hygiène", "prévention"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-032",
+      "question": "Comment prévenir les troubles circulatoires ?",
+      "reponse": "PRÉVENTION TROUBLES CIRCULATOIRES :\n1. MOBILISATION :\n• Changes position fréquents\n• Mobilisations passives douces\n• Élévation jambes si œdème\n• Exercices actifs si possible\n2. COMPRESSION :\n• Bas de contention si prescrits\n• Mesure correcte nécessaire\n• Mettre avant lever\n• Retirer la nuit\n3. SURVEILLANCE :\n• Œdèmes chevilles/jambes\n• Changements couleur peau\n• Température membres\n• Douleurs/crampes\n4. HYDRATATION :\n• Boire régulièrement\n• Limiter sel\n• Alimentation équilibrée\n5. MÉDICAL :\n• Échographie Doppler si suspicion\n• Anticoagulants si prescrits\n• Consultation angiologue",
+      "tags": ["circulation", "prévention", "veines"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-033",
+      "question": "Bilan ophtalmologique régulier, quelle fréquence ?",
+      "reponse": "SUIVI OPHTALMOLOGIQUE :\nFRÉQUENCE :\n• Naissance : dépistage anomalies\n• 6 mois : premier examen complet\n• Annuel jusqu'à 3 ans\n• Puis tous les 2 ans si normal\nEXAMENS NÉCESSAIRES :\n• Acuité visuelle adaptée\n• Fond d'œil\n• Pression intra-oculaire\n• Mouvements oculaires\n• Réfraction\nPROBLÈMES FRÉQUENTS :\n• Strabisme\n• Amblyopie (œil paresseux)\n• Troubles réfractifs\n• Nystagmus\n• Atteintes neurologiques\nADAPTATIONS :\n• Lunettes avec attaches\n• Verres incassables\n• Entraînement visuel\n• Communication alternative\nCONSULTER si :\n• Clignement excessif\n• Yeux rouges\n• Larmoiement\n• Photophobie\n• Strabisme apparu",
+      "tags": ["yeux", "vision", "ophtalmo"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-034",
+      "question": "Surveillance auditive pour enfant handicapé ?",
+      "reponse": "SUIVI AUDITIF :\nDÉPISTAGE :\n• À la naissance : OEA\n• Puis tests comportementaux\n• Audiométrie adaptée\nFRÉQUENCE :\n• Annuel si risque\n• Tous 2 ans si normal\n• Après infections sévères\nPROBLÈMES COURANTS :\n• Otites séreuses fréquentes\n• Surdi-mutité associée\n• Troubles traitement auditif\nSURVEILLANCE PARENTS :\n• Réaction aux bruits\n• Développement langage\n• Comportement communication\n• Équilibre/vertiges\nADAPTATIONS :\n• Appareils auditifs si nécessaire\n• Systèmes FM en classe\n• Langage des signes\n• Communication alternative\nCONSULTER si :\n• Ne sursaute pas bruits forts\n• Ne tourne pas tête vers sons\n• Retard langage\n• Infections ORL répétées",
+      "tags": ["audition", "oreilles", "surveillance"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-035",
+      "question": "Comment prévenir les luxations de hanche ?",
+      "reponse": "PRÉVENTION LUXATION HANCHE :\nENFANTS IMC (Infirmité Motrice Cérébrale) :\n1. SURVEILLANCE :\n• Radiographie hanches :\n  - À 1 an\n  - Puis annuel jusqu'à 4 ans\n  - Tous 2 ans jusqu'à maturation\n• Mesure angle migration\n• Examen clinique mobilité\n2. POSITIONNEMENT :\n• Écartement hanches\n• Coussin d'abduction\n• Éviter adduction forcée\n• Positions variées\n3. MOBILISATION :\n• Écartements doux\n• Rotation contrôlée\n• Pas d'étirements brusques\n4. TRAITEMENT :\n• Kinésithérapie adaptée\n• Attelles si début décentrage\n• Chirurgie si nécessaire\n5. SIGNES ALERTE :\n• Asymétrie plis fessiers\n• Différence longueur jambes\n• Mobilité réduite\n• Douleurs à la mobilisation",
+      "tags": ["hanche", "luxation", "prévention"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-036",
+      "question": "Bilan rénal annuel pour enfant sondé ?",
+      "reponse": "SUIVI RÉNAL SONDE URINAIRE :\nEXAMENS ANNUELLS :\n1. BIOLOGIQUE :\n• Créatinine sanguine\n• Urée\n• Ionogramme sanguin\n• ECBU (examen urines)\n2. IMAGERIE :\n• Échographie rénale :\n  - Taille reins\n  - Dilatation voies urinaires\n  - Calculs\n  - Résidu post-miction\n• Uroscanner si anomalies\n3. FONCTIONNEL :\n• Débit urinaire\n• Pression vésicale si possible\n• Bilan urodynamique\n4. CLINIQUE :\n• Pression artérielle\n• Recherche œdèmes\n• Signes infections\nFRÉQUENCE INFECTIONS :\n• ECBU mensuel si infections répétées\n• Bactériurie asymptomatique ne pas traiter\n• Traiter seulement si fièvre/symptômes",
+      "tags": ["rein", "sonde", "surveillance"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-037",
+      "question": "Comment surveiller l'ostéoporose secondaire ?",
+      "reponse": "SURVEILLANCE OSTÉOPOROSE :\nFACTEURS RISQUE :\n• Immobilité prolongée\n• Corticoïdes au long cours\n• Nutrition insuffisante\n• Carence vitamine D\nEXAMENS :\n• Densitométrie osseuse :\n  - Premier à 5-6 ans\n  - Pousses de croissance\n  - Après fractures\n  - Sous traitement\n• Radiographies si douleurs\n• Marqueurs osseux sanguins\nPRÉVENTION :\n1. NUTRITION :\n• Calcium : 800-1200mg/jour\n• Vitamine D : 800-1200UI/jour\n• Protéines suffisantes\n2. ACTIVITÉ :\n• Mobilisation passive/active\n• Mise en charge si possible\n• Vibration plates-formes\n3. TRAITEMENT :\n• Biphosphonates si fractures\n• Surveillance effets secondaires\n• Kinésithérapie adaptée",
+      "tags": ["ostéoporose", "os", "surveillance"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-038",
+      "question": "Prévention troubles digestifs chroniques ?",
+      "reponse": "PRÉVENTION TROUBLES DIGESTIFS :\n1. CONSTIPATION :\n• Hydratation suffisante\n• Fibres adaptées (pas trop)\n• Position toilettes correcte\n• Massages abdominaux\n• Laxatifs si nécessaire\n2. REFLUX :\n• Repas petites quantités\n• Position semi-assise après repas\n• Aliments non irritants\n• Traitement antisécrétoire\n3. TROUBLES MOTRICITÉ :\n• Aliments textures adaptées\n• Temps repas suffisant\n• Position assise correcte\n• Évaluation orthophoniste\n4. SURVEILLANCE :\n• Poids régulier\n• Vomissements/douleurs\n• Selles fréquence/consistance\n• Ballonnements\n5. BILAN :\n• Transit radio si nécessaire\n• pH-métrie si reflux\n• Endoscopie si anomalies",
+      "tags": ["digestif", "prévention", "constipation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-039",
+      "question": "Surveillance cutanée sous attelles/orthèses ?",
+      "reponse": "SOINS PEAU SOUS ORTHÈSES :\nINSPECTION QUOTIDIENNE :\n• Rougeurs persistantes\n• Plaies/ampoules\n• Zones de frottement\n• Macération humidité\n• Odeurs inhabituelles\nPRÉVENTION :\n1. HYGIÈNE :\n• Peau propre et sèche\n• Talc si transpiration\n• Crème barrière si fragile\n2. ORTHÈSES :\n• Adaptation parfaitement\n• Bords arrondis\n• Rembourrage suffisant\n• Aération régulière\n3. PORT :\n• Heures progressives\n• Pauses régulières\n• Alternance si plusieurs\n4. ENTRETIEN :\n• Nettoyage quotidien\n• Séchage complet\n• Vérification usure\nCONSULTER si :\n• Plaie qui ne guérit pas\n• Infection (pus, rougeur)\n• Douleurs sous orthèse\n• Problèmes récurrents",
+      "tags": ["peau", "orthèses", "prévention"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-040",
+      "question": "Comment prévenir les infections nosocomiales lors d'hospitalisations ?",
+      "reponse": "PRÉVENTION INFECTIONS HÔPITAL :\n1. HYGIÈNE MAINS :\n• Solution hydroalcoolique entrée/sortie\n• Lavage savon avant/après soins\n• Inviter soignants à le faire\n2. ENVIRONNEMENT :\n• Nettoyer poignées, télécommande\n• Éviter fleurs/eau stagnante\n• Draps personnels si possible\n3. SONDES/CATHÉTERS :\n• Date pose sur pansement\n• Surveillance signes infection\n• Retrait précoce si possible\n4. ALIMENTATION :\n• Vérifier dates péremption\n• Hygiène mains avant repas\n• Éviter aliments risques\n5. VISITEURS :\n• Pas de visite si malade\n• Hygiène mains obligatoire\n• Limiter nombre\n6. ANTIBIOTHÉRAPIE :\n• Appropriée\n• Durée adaptée\n• Pas de traitement systématique",
+      "tags": ["infection", "hôpital", "prévention"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-041",
+      "question": "Bilan neurologique annuel, quoi vérifier ?",
+      "reponse": "SUIVI NEUROLOGIQUE :\nEXAMEN CLINIQUE :\n1. MOTRICITÉ :\n• Tonus musculaire\n• Force segmentaire\n• Réflexes ostéo-tendineux\n• Mouvements anormaux\n2. SENSITIVITÉ :\n• Réponse stimulation\n• Sensibilité profonde\n• Douleurs neuropathiques\n3. FONCTIONS SUPÉRIEURES :\n• Éveil/vigilance\n• Communication\n• Comportement\n4. CRÂNIEN :\n• Nerfs crâniens\n• Vision/audition\n• Déglutition\nEXAMENS COMPLÉMENTAIRES :\n• EEG si épilepsie\n• IRM/Scanner si évolution\n• Potentiels évoqués\nMISE À JOUR :\n• Traitements médicamenteux\n• Objectifs rééducation\n• Projet de vie",
+      "tags": ["neurologique", "bilan", "suivi"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-042",
+      "question": "Surveillance médicamenteuse effets secondaires ?",
+      "reponse": "SURVEILLANCE MÉDICAMENTS :\nANTI-ÉPILEPTIQUES :\n• Somnolence/irritabilité\n• Troubles hépatiques\n• Allergies cutanées\n• Prise poids\nMYORELAXANTS :\n• Faiblesse musculaire\n• Sécheresse bouche\n• Constipation\n• Troubles hépatiques\nBENZODIAZÉPINES :\n• Sédation\n• Accoutumance\n• Paradoxal agitation\n• Troubles mémoire\nANTICHOLINERGIQUES :\n• Sécheresse bouche/yeux\n• Constipation\n• Rétention urinaire\n• Confusion\nCORTICOÏDES :\n• Prise poids\n• Ostéoporose\n• Hypertension\n• Diabète\n• Infections\nACTION :\n• Carnet effets secondaires\n• Bilans sanguins réguliers\n• Adaptation posologie\n• Alternatives si possible",
+      "tags": ["médicaments", "surveillance", "effets"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-043",
+      "question": "Comment prévenir les troubles posturaux ?",
+      "reponse": "PRÉVENTION TROUBLES POSTURAUX :\n1. ÉQUIPEMENTS ADAPTÉS :\n• Fauteuil réglable\n• Coussin de positionnement\n• Table inclinable\n• Support tête si besoin\n2. CHANGEMENTS POSITION :\n• Alterner assis/couché\n• Varier positions\n• Durée adaptée\n3. RENFORCEMENT :\n• Muscles paravertébraux\n• Ceinture scapulaire\n• Muscles abdominaux\n4. ÉVALUATION :\n• Radiographie rachis annuelle\n• Examen postural régulier\n• Mesure courbures\n5. TRAITEMENT :\n• Kinésithérapie spécifique\n• Corset si scoliose\n• Chirurgie si déformation\n6. SIGNES ALERTE :\n• Asymétrie épaules/bassin\n• Gibbosité (bosse dos)\n• Difficultés position assise\n• Douleurs dorsales",
+      "tags": ["posture", "prévention", "colonne"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-044",
+      "question": "Bilan nutritionnel complet, quand et quoi ?",
+      "reponse": "BILAN NUTRITIONNEL :\nINDICATIONS :\n• Prise poids insuffisante\n• Obésité\n• Troubles digestifs\n• Hospitalisations répétées\nEXAMENS :\n1. ANTHROPOMÉTRIE :\n• Poids, taille, PC\n• Plis cutanés\n• Circonférences\n2. BIOLOGIQUE :\n• Albumine, pré-albumine\n• Hémoglobine, fer\n• Vitamines A, D, E\n• Calcium, phosphore\n• Zinc, sélénium\n3. CLINIQUE :\n• État cutané\n• Muqueuses\n• Œdèmes\n• Force musculaire\n4. DIÉTÉTIQUE :\n• Enquête alimentaire\n• Apports calculés\n• Besoins estimés\nFRÉQUENCE :\n• Annuel si stable\n• Trimestriel si problèmes\n• Hospitalisation si dénutrition",
+      "tags": ["nutrition", "bilan", "surveillance"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-045",
+      "question": "Surveillance cardiovasculaire enfant handicapé ?",
+      "reponse": "SUIVI CARDIOVASCULAIRE :\nEXAMENS RÉGULIERS :\n• Pression artérielle : mensuelle\n• Fréquence cardiaque : occasionnelle\n• Auscultation cardiaque : annuelle\n• ECG : si anomalies\nPROBLÈMES FRÉQUENTS :\n• Hypotension orthostatique\n• Troubles rythme\n• Cardiomyopathies associées\n• Effets secondaires médicaments\nSURVEILLANCE PARENTS :\n• Pâleur/cyanose\n• Essoufflement\n• Fatigue excessive\n• Syncopes/vertiges\n• Œdèmes\nPRÉVENTION :\n• Hydratation suffisante\n• Sel adapté\n• Positions progressives\n• Exercices adaptés\nCONSULTER si :\n• Douleur thoracique\n• Essoufflement au repos\n• Pouls irrégulier\n• Syncope répétée",
+      "tags": ["cœur", "cardiovasculaire", "surveillance"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-046",
+      "question": "Comment prévenir les troubles du sommeil ?",
+      "reponse": "PRÉVENTION TROUBLES SOMMEIL :\n1. HYGIÈNE SOMMEIL :\n• Heures régulières\n• Routine coucher\n• Environnement calme\n• Température adaptée\n2. CONFORT :\n• Position adaptée\n• Matelas/coussin adaptés\n• Vêtements confortables\n• Protection incontinence\n3. ALIMENTATION :\n• Repas léger le soir\n• Pas de stimulants\n• Hydratation adaptée\n4. ACTIVITÉ :\n• Exercices jour\n• Relaxation soir\n• Pas d'écrans avant coucher\n5. MÉDICAL :\n• Traiter douleurs\n• Gérer reflux\n• Évaluer apnées\n• Médication si nécessaire\n6. SURVEILLANCE :\n• Carnet sommeil\n• Qualité/réparateur\n• Somnolence journée\nCONSULTATION si :\n• Insomnie chronique\n• Apnées suspectées\n• Sommeil non réparateur",
+      "tags": ["sommeil", "prévention", "hygiène"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-047",
+      "question": "Bilan psychologique annuel nécessaire ?",
+      "reponse": "SUIVI PSYCHOLOGIQUE :\nINDICATIONS :\n• Adaptation au handicap\n• Troubles comportement\n• Anxiété/dépression\n• Difficultés familiales\n• Scolarisation\nÉVALUATION :\n1. ENFANT :\n• État émotionnel\n• Capacités cognitives\n• Comportement\n• Qualité vie\n2. FAMILLE :\n• Stress parental\n• Relations familiales\n• Soutien social\n• Besoins accompagnement\nFRÉQUENCE :\n• Annuel si stable\n• Plus fréquent si difficultés\n• Évaluation transitions\nBÉNÉFICES :\n• Détection précoce problèmes\n• Stratégies adaptation\n• Soutien parental\n• Orientation ressources",
+      "tags": ["psychologique", "bilan", "soutien"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-048",
+      "question": "Surveillance troubles endocriniens fréquents ?",
+      "reponse": "TROUBLES ENDOCRINIENS COURANTS :\n1. CROISSANCE :\n• Retard statural\n• Courbes à surveiller\n• Hormone croissance si déficit\n2. PUBERTÉ :\n• Précocité/tardivité\n• Surveillance développement\n• Traitement si nécessaire\n3. THYROÏDE :\n• Hypothyroïdie fréquente\n• TSH annuelle\n• Traitement substitutif\n4. VITAMINE D :\n• Carence fréquente\n• Dosage annuel\n• Supplémentation systématique\n5. MÉTABOLISME :\n• Troubles glycémiques\n• Lipidique\n• Poids\nSURVEILLANCE :\n• Endocrinologue pédiatrique\n• Bilans hormonaux\n• Adaptation traitement\nCONSULTER si :\n• Cassure courbe croissance\n• Puberté anormale\n• Prise/perte poids rapide",
+      "tags": ["endocrinien", "hormones", "surveillance"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-049",
+      "question": "Comment prévenir les complications orthopédiques ?",
+      "reponse": "PRÉVENTION COMPLICATIONS ORTHOPÉDIQUES :\n1. SURVEILLANCE :\n• Hanches : radiographie annuelle\n• Rachis : examen postural\n• Membres : mobilité, déformations\n2. POSITIONNEMENT :\n• Alternance positions\n• Attelles de nuit\n• Équipements adaptés\n3. RÉÉDUCATION :\n• Étirements doux\n• Mobilisations\n• Renforcement si possible\n4. CHIRURGIE :\n• Programmation précoce\n• Multidisciplinaire décision\n• Rééducation post-op\n5. SIGNES ALERTE :\n• Douleurs articulaires\n• Mobilité réduite\n• Déformations progressives\n• Difficultés installations\nPRÉVENTION SPÉCIFIQUE :\n• Scoliose : corset, chirurgie\n• Luxation hanche : attelles, chirurgie\n• Rétractions : étirements, chirurgie\n• Pieds bots : attelles, chirurgie",
+      "tags": ["orthopédique", "prévention", "déformations"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-050",
+      "question": "Bilan complet avant intervention chirurgicale ?",
+      "reponse": "BILAN PRÉ-OPÉRATOIRE COMPLET :\n1. MÉDICAL :\n• Examen général\n• Évaluation risque\n• Optimisation état\n2. PARACLINIQUE :\n• NFS, coagulation\n• Ionogramme, fonction rénale\n• ECG, radiographie thorax\n• Autres selon pathologie\n3. SPÉCIALISTES :\n• Anesthésiste : consultation obligatoire\n• Cardiologue si nécessaire\n• Pneumologue si respiratoire\n• Autres selon comorbidités\n4. PRÉPARATION :\n• Arrêt certains médicaments\n• Prévention infections\n• Information famille\n• Organisation post-op\n5. DOSSIER :\n• Synthèse complète\n• Ordonnances\n• Contacts urgents\n• Projet de soins\nOBJECTIF : Minimiser risques, optimiser récupération",
+      "tags": ["chirurgie", "bilan", "pré-opératoire"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-051",
+      "question": "Comment faire un change pour un enfant de 40kg sans se blesser ?",
+      "reponse": "TECHNIQUE SAFE-CHANGE :\n1. Hauteur table adaptée (niveau hanches)\n2. Roulez d'un côté, nettoyez, puis autre côté\n3. Utilisez coussin de transfert si besoin\n4. Jamais de torsion du dos\n5. Deux personnes si nécessaire\n6. Matériel à portée avant de commencer",
+      "tags": ["change", "ergonomie", "soins"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-052",
+      "question": "Toilette complète au lit : procédure étape par étape ?",
+      "reponse": "TOILETTE AU LIT SÉQUENCE :\n1. Visage + yeux (compresses séparées)\n2. Torse + bras (zone par zone)\n3. Abdomen + aines\n4. Jambes + pieds\n5. Dos (position latérale)\n6. Rincer sécher chaque zone\n7. Appliquer crème si besoin\n8. Changer drap protecteur",
+      "tags": ["toilette", "lit", "hygiène"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-053",
+      "question": "Bain adapté pour enfant avec paralysie des 4 membres ?",
+      "reponse": "BAIN SÉCURISÉ :\n• Siège de bain avec sangles\n• Température eau 37°C\n• Support tête si nécessaire\n• Temps limité 10-15min\n• Séchage immédiat\n• Surveillance thermorégulation\n• Jamais seul dans le bain",
+      "tags": ["bain", "adapté", "sécurité"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-054",
+      "question": "Soins de bouche pour enfant qui ne coopère pas ?",
+      "reponse": "BROSSAGE ADAPTÉ :\n1. Brosse électrique petite tête\n2. Goût dentifrice apprécié\n3. Position semi-assise\n4. Deux personnes : une tient, une brosse\n5. Temps court mais efficace\n6. Rincer avec compresse\n7. Bains de bouche si prescription",
+      "tags": ["bouche", "brossage", "dents"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-055",
+      "question": "Soins des yeux pour enfant qui ne cligne pas assez ?",
+      "reponse": "PROTECTION OCULAIRE :\n• Larmes artificielles 4x/jour\n• Pommade nuit si cornée sèche\n• Protection lunettes si nécessaire\n• Surveillance rougeurs/douleurs\n• Consultation ophtalmo régulière\n• Éviter vent/air conditionné",
+      "tags": ["yeux", "sécheresse", "soins"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-056",
+      "question": "Comment dégager le nez encombré sans aspiration traumatisante ?",
+      "reponse": "DÉSOBSTRUCTION NASALE :\n1. Sérum physiologique\n2. Mouche-bébé électrique moins agressif\n3. Position tête sur côté\n4. Une narine à la fois\n5. Humidificateur d'air chambre\n6. Si infections répétées : consulter ORL",
+      "tags": ["nez", "encombrement", "soins"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-057",
+      "question": "Nettoyage oreilles enfant handicapé sans risque ?",
+      "reponse": "HYGIÈNE AUDITIVE :\n• Nettoyer pavillon avec compresse humide\n• NE PAS introduire coton-tige\n• Si bouchon : consultation ORL\n• Surveillance otites fréquentes\n• Protéger eau bain avec bouchons",
+      "tags": ["oreilles", "nettoyage", "soins"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-058",
+      "question": "Coupe ongles enfant avec mouvements involontaires ?",
+      "reponse": "COUPE ONGLES SÉCURISÉE :\n• Pendant sommeil\n• Ciseaux à bout rond\n• Limer plutôt que couper\n• Deux personnes si nécessaire\n• Éclairage maximal\n• Après bain (ongles plus mous)",
+      "tags": ["ongles", "soins", "sécurité"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-059",
+      "question": "Shampooing pour enfant restant allongé ?",
+      "reponse": "SHAMPOOING ALLONGÉ :\n• Bac à shampooing adapté\n• Serviette roulée sous nuque\n• Eau tiède, pas chaude\n• Produit doux pH neutre\n• Rinçage soigneux\n• Séchage immédiat cheveux",
+      "tags": ["cheveux", "shampooing", "soins"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-060",
+      "question": "Soins peau très fragile sujet aux lésions ?",
+      "reponse": "PEAU FRAGILE : PROTECTION :\n• Nettoyants sans savon\n• Séchage par tamponnement\n• Crèmes barrières siliconées\n• Éviter frottements\n• Vêtements 100% coton\n• Changes fréquents\n• Surveillance quotidienne",
+      "tags": ["peau", "fragile", "soins"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-061",
+      "question": "Quelle protection incontinence choisir selon l'âge et le poids ?",
+      "reponse": "CHOIX PROTECTIONS :\n• 0-3 ans : couches classiques taille adaptée\n• 4-7 ans : changes junior (10-25kg)\n• 8-15 ans : changes adultes S/M\n• >15 ans : changes adultes M/L/XL\n• Critères : absorption, confort, anti-fuite\n• Essayer plusieurs marques\n• Aides MDPH possible",
+      "tags": ["incontinence", "protection", "choix"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-062",
+      "question": "Utilisation lève-personne : sécurité et technique ?",
+      "reponse": "LÈVE-PERSONNE : BONNES PRATIQUES :\n• Formation obligatoire\n• Vérifier charge maximale\n• Sangler correctement\n• Pas de précipitation\n• Espace dégagé\n• Batterie chargée\n• Entretien régulier",
+      "tags": ["lève-personne", "transfert", "sécurité"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-063",
+      "question": "Transfert sécurisé lit-fauteuil sans équipement ?",
+      "reponse": "TRANSFERT MANUEL :\n1. Fauteuil angle 45° par rapport lit\n2. Freins bloqués\n3. Pieds enfant au sol\n4. Parent dos droit, genoux fléchis\n5. Prise solide sous aisselles\n6. Rotation, pas soulèvement\n7. Jamais seul si enfant lourd",
+      "tags": ["transfert", "manuel", "sécurité"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-064",
+      "question": "Installation confortable au lit pour toute la nuit ?",
+      "reponse": "CONFORT NOCTURNE :\n• Coussin sous genoux (léger fléchissement)\n• Oreiller adapté hauteur\n• Position semi-latérale\n• Draps sans plis\n• Température adaptée\n• Protection incontinence\n• Rotation si possible",
+      "tags": ["lit", "confort", "nuit"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-065",
+      "question": "Réglage fauteuil roulant pour position optimale ?",
+      "reponse": "RÉGLAGES FAUTEUIL :\n• Hauteur assise : pieds à plat\n• Profondeur : 2 doigts entre genou et siège\n• Largeur : hanches + 2cm\n• Dossier : soutien lombaires\n• Accoudoirs : coudes 90°\n• Appui-tête si nécessaire\n• Réévaluation régulière",
+      "tags": ["fauteuil", "réglage", "position"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-066",
+      "question": "Utilisation planche de transfert : quelle technique ?",
+      "reponse": "PLANCHE TRANSFERT :\n• Surface antidérapante\n• Positionner solidement\n• Glisser doucement\n• Une personne guide, l'autre pousse\n• Ne pas traîner sur planche\n• Nettoyer après usage\n• Vérifier usure régulièrement",
+      "tags": ["planche", "transfert", "technique"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-067",
+      "question": "Ajustement harnais sécurité fauteuil : comment vérifier ?",
+      "reponse": "HARNais SÉCURITÉ :\n• Bande pelvienne : serrée mais confortable\n• Bande thoracique : sternum niveau\n• Pas de torsion sangles\n• Boucles vérifiées\n• Test résistance mensuel\n• Changement si usé\n• Adapté à la croissance",
+      "tags": ["harnais", "sécurité", "fauteuil"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-068",
+      "question": "Position idéale pour les repas chez enfant dysphagique ?",
+      "reponse": "POSITION REPAS :\n• Assis à 90°\n• Tête légèrement inclinée\n• Support pieds\n• Table à bonne hauteur\n• Environnement calme\n• Temps suffisant\n• Surveillance signes fausse route",
+      "tags": ["position", "repas", "dysphagie"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-069",
+      "question": "Installation pour activités manuelles adaptées ?",
+      "reponse": "POSTURE ACTIVITÉS :\n• Table inclinable 15-45°\n• Support avant-bras\n• Éclairage adapté\n• Matériel à portée\n• Changement position régulier\n• Pauses toutes les 20min\n• Adaptation selon capacités",
+      "tags": ["activités", "position", "ergonomie"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-070",
+      "question": "Programme de rotation nocturne pour prévention escarres ?",
+      "reponse": "ROTATION NUIT :\n• Dos : 20h-00h\n• Côté droit : 00h-04h\n• Côté gauche : 04h-08h\n• Utiliser coussins positionnement\n• Vérifier zones pression\n• Adapté selon tolérance\n• Carnet de rotation",
+      "tags": ["rotation", "nuit", "escarres"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-071",
+      "question": "Soins trachéotomie à domicile : procédure de base ?",
+      "reponse": "SOINS TRACHÉOTOMIE :\n• Changement canule selon prescription\n• Aspiration stérile si encombrement\n• Nettoyage stomie 2x/jour\n• Surveillance signes infection\n• Humidification air\n• Formation entourage\n• Kit d'urgence toujours disponible",
+      "tags": ["trachéotomie", "soins", "respiratoire"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-072",
+      "question": "Soins gastrostomie : hygiène et surveillance ?",
+      "reponse": "GASTROSTOMIE ENTRETIEN :\n• Nettoyage quotidien eau savonneuse\n• Séchage soigneux\n• Rotation plaque si nécessaire\n• Surveillance rougeurs/écoulements\n• Changement sonde selon prescription\n• Formation administration nutrition\n• Complications : infection, granulome",
+      "tags": ["gastrostomie", "soins", "nutrition"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-073",
+      "question": "Soins sonde urinaire permanente : fréquence et technique ?",
+      "reponse": "SONDE URINAIRE :\n• Nettoyage méat 2x/jour\n• Rotation sonde légère\n• Poche en dessous vessie\n• Vidange régulière\n• Changement selon prescription\n• Surveillance infections\n• Hydratation suffisante",
+      "tags": ["sonde", "urinaire", "soins"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-074",
+      "question": "Administration lavements évacuateurs : procédure ?",
+      "reponse": "LAVEMENTS : TECHNIQUE :\n• Position latérale gauche\n• Lubrification canule\n• Introduction douce\n• Administration lente\n• Maintien si possible 5-10min\n• Toilette après évacuation\n• Adaptation fréquence selon besoin",
+      "tags": ["lavement", "constipation", "soins"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-075",
+      "question": "Administration médicaments voie rectale : bonne pratique ?",
+      "reponse": "VOIE RECTALE :\n• Suppositoire : pointe en premier\n• Crème : canule courte\n• Position latérale\n• Maintien fesses serrées 5min\n• Pas après selles\n• Notez administration\n• Alternative si diarrhée",
+      "tags": ["médicaments", "rectal", "administration"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-076",
+      "question": "Préparation mélanges nutritifs pour sonde gastrique ?",
+      "reponse": "NUTRITION ENTÉRALE :\n• Hygiène mains stricte\n• Matériel stérile\n• Préparation fraîche ou conservation 24h max\n• Température ambiante\n• Administration lente\n• Rinçage sonde après\n• Surveillance tolérance",
+      "tags": ["nutrition", "sonde", "préparation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-077",
+      "question": "Entretien quotidien matériel médical : checklist ?",
+      "reponse": "ENTRETIEN MATÉRIEL :\n• Fauteuil : vérif freins, pneus\n• Lit : vérif moteurs, stabilité\n• Lève-personne : batterie, sangles\n• Aspirateur : filtre, bocaux\n• Respirateur : filtres, alarmes\n• Pousse-seringue : propreté\n• Documentation entretien",
+      "tags": ["entretien", "matériel", "maintenance"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-078",
+      "question": "Stérilisation matériel réutilisable à domicile ?",
+      "reponse": "STÉRILISATION DOMICILE :\n• Matériel démontable\n• Nettoyage soigneux\n• Stérilisation vapeur si stérilisateur\n• Sinon désinfection chimique\n• Séchage air libre\n• Stockage propre\n• Changement selon usure",
+      "tags": ["stérilisation", "matériel", "hygiène"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-079",
+      "question": "Gestion stocks fournitures médicales : organisation ?",
+      "reponse": "GESTION STOCKS :\n• Inventaire mensuel\n• Seuil alerte 2 semaines\n• Commande automatique si possible\n• Rotation premier entré/premier sorti\n• Zone propre/sale séparée\n• Température adaptée\n• Liste fournisseurs urgents",
+      "tags": ["stocks", "fournitures", "organisation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-080",
+      "question": "Organisation armoire à pharmacie sécurisée ?",
+      "reponse": "ARM PHARMACIE :\n• Médicaments par catégorie\n• Ordonnances à jour\n• Dates péremption vérifiées mensuellement\n• Hors portée enfants\n• Température contrôlée\n• Liste numéros urgence visible\n• Matériel premiers secours",
+      "tags": ["pharmacie", "médicaments", "organisation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-081",
+      "question": "Comment organiser un pilulier pour une semaine de traitements complexes ?",
+      "reponse": "PILULIER HEBDOMADAIRE :\n• 4 prises/jour : petit-déjeuner, déjeuner, dîner, coucher\n• Couleurs différentes par prise\n• Étiquettes claires\n• Place pour médicaments PRN\n• Vérification croisée\n• Stock séparé pour réappro\n• Adapté aux vacances/déplacements",
+      "tags": ["pilulier", "organisation", "médicaments"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-082",
+      "question": "Calcul posologie selon poids en cours de croissance ?",
+      "reponse": "CALCUL POSOLOGIE :\n• Poids actualisé mensuellement\n• Dose = mg/kg x poids actuel\n• Vérifier dose maximale/jour\n• Ajuster selon fonctions rénales\n• Outil de calcul validé\n• Double vérification\n• Notification médecin si ajustement >20%",
+      "tags": ["posologie", "calcul", "poids"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-083",
+      "question": "Administration médicaments difficiles à avaler ?",
+      "reponse": "MÉDICAMENTS DIFFICILES :\n• Gélules : ouvrir si autorisé\n• Comprimés : écraser si autorisé\n• Mélanger avec compote/yogourt\n• Une médication à la fois\n• Rincer bouche après\n• Alternative formes liquides\n• Consultation pharmacien",
+      "tags": ["administration", "médicaments", "difficulté"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-084",
+      "question": "Compatibilités mélanges médicaments dans une même seringue ?",
+      "reponse": "MÉLANGES MÉDICAMENTEUX :\n• Vérifier compatibilité avant\n• Guide de référence obligatoire\n• Préparez juste avant administration\n• Observateur changement couleur/précipité\n• Administration immédiate\n• Pas de mélange sans certitude\n• Consulter pharmacie hospitalière",
+      "tags": ["compatibilité", "mélanges", "médicaments"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-085",
+      "question": "Gestion effets secondaires des myorelaxants ?",
+      "reponse": "EFFETS MYORELAXANTS :\n• Somnolence : début traitement, dose soir\n• Faiblesse : ajuster dose\n• Constipation : laxatif préventif\n• Sécheresse bouche : bonbons sans sucre\n• Surveillance fonctions hépatiques\n• Adaptation progressive\n• Alternative si intolérance",
+      "tags": ["effets secondaires", "myorelaxants", "surveillance"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-086",
+      "question": "Surveillance interactions médicamenteuses avec traitement anti-épileptique ?",
+      "reponse": "INTERACTIONS ANTI-ÉPILEPTIQUES :\n• Certains diminuent efficacité contraception\n• Interactions avec antibiotiques\n• Surveillance enzymes hépatiques\n• Niveaux sanguins si suspicion\n• Carnet interactions disponible\n• Un seul prescripteur si possible\n• Pharmacien référent",
+      "tags": ["interactions", "médicaments", "épilepsie"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-087",
+      "question": "Adaptation traitement selon état (maladie, fièvre, etc.) ?",
+      "reponse": "AJUSTEMENT ÉTAT :\n• Fièvre : vérifier interactions\n• Vomissements : forme alternative\n• Diarrhée : surveillance absorption\n• Infection : interactions antibiotiques\n• Chirurgie : adaptation antécédents\n• Carnet d'ajustements\n• Contact médecin avant changement",
+      "tags": ["adaptation", "traitement", "état"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-088",
+      "question": "Gestion stocks médicaments chroniques : éviter rupture ?",
+      "reponse": "STOCKS MÉDICAMENTS :\n• Commande 15 jours avant fin\n• Pharmacie fidélisée\n• Ordonnances sécurisées\n• Stock sécurité 1 semaine\n• Liste urgences weekends\n• Alertes péremption\n• Circuit délégué si absence",
+      "tags": ["stocks", "médicaments", "rupture"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-089",
+      "question": "Ordonnances sécurisées pour traitements contrôlés ?",
+      "reponse": "ORDONNANCES SÉCURISÉES :\n• Original obligatoire\n• Durée validité respectée\n• Renouvellement anticipé\n• Double si perte\n• Télétransmission si possible\n• Pharmacie informée besoins\n• Archive 3 ans minimum",
+      "tags": ["ordonnances", "sécurité", "traitements"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-090",
+      "question": "Traitements injectables à domicile : organisation et sécurité ?",
+      "reponse": "INJECTIONS DOMICILE :\n• Formation obligatoire\n• Matériel stérile\n• Rotation sites injection\n• Surveillance réactions locales\n• Élimination containers sécurisée\n• Carnet d'injections\n• Contact référent si problème",
+      "tags": ["injections", "domicile", "sécurité"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-091",
+      "question": "Aérosolthérapie : technique optimale pour enfant peu coopérant ?",
+      "reponse": "AÉROSOLS ENFANT :\n• Pendant sommeil ou activité calme\n• Masque bien adapté\n• Temps nécessaire respecté\n• Nettoyage matériel après usage\n• Médicament dans l'ordre prescrit\n• Surveillance efficacité\n• Alternative chambre d'inhalation",
+      "tags": ["aérosols", "respiratoire", "technique"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-092",
+      "question": "Kinésithérapie respiratoire à domicile : manœuvres autorisées ?",
+      "reponse": "KINÉ RESPIRATOIRE :\n• Clapping selon formation\n• Drainage postural\n• Expiration lente prolongée\n• Vibractions manuelles\n• Toux provoquée si formé\n• Surveillance tolérance\n• Arrêt si cyanose/détresse",
+      "tags": ["kiné", "respiratoire", "domicile"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-093",
+      "question": "Massages thérapeutiques pour spasticité : techniques ?",
+      "reponse": "MASSAGES SPASITICITÉ :\n• Effleurage profond\n• Pas sur zones contractées\n• Chaleur avant massage\n• Durée 10-15 minutes\n• Huile neutre\n• Après étirements\n• Jamais douloureux",
+      "tags": ["massages", "spasticité", "relaxation"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-094",
+      "question": "Étirements programmés : fréquence et durée idéales ?",
+      "reponse": "ÉTIREMENTS :\n• 2x/jour minimum\n• 30 secondes par muscle\n• Jamais brusque\n• Respiration libre\n• Après chaleur locale\n• Tenue régulière\n• Objectif maintien amplitude",
+      "tags": ["étirements", "spasticité", "prévention"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-095",
+      "question": "Applications chaud/froid : indications et contre-indications ?",
+      "reponse": "CHAUD/FROID :\n• CHAUD : contractures, avant mobilisation (20min max)\n• FROID : inflammation, spasmes aigus (15min max)\n• CONTRE chaud : inflammation, troubles sensitifs\n• CONTRE froid : troubles circulatoires\n• Surveillance peau\n• Pas direct sur peau",
+      "tags": ["chaud", "froid", "douleur"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-096",
+      "question": "Orthèses de série vs sur mesure : critères de choix ?",
+      "reponse": "CHOIX ORTHÈSES :\n• Série : déformations légères, prévention\n• Sur mesure : déformations installées\n• Évaluation pluridisciplinaire\n• Prise en charge MDPH différente\n• Adaptation progressive\n• Entretien spécifique\n• Réévaluation régulière",
+      "tags": ["orthèses", "choix", "adaptation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-097",
+      "question": "Utilisation verticalisateur : bénéfices et précautions ?",
+      "reponse": "VERTICALISATEUR :\n• BÉNÉFICES : circulation, os, fonctions organes\n• PRÉCAUTIONS : pression artérielle, tolérance\n• Début progressif 5-10min\n• Angle augmenté lentement\n• Surveillance signes intolérance\n• Attelles si nécessaire\n• Objectif : 30min-1h/jour",
+      "tags": ["verticalisateur", "position", "bénéfices"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-098",
+      "question": "Programme de mobilisation passive quotidien : séquence type ?",
+      "reponse": "MOBILISATION PASSIVE :\n• Membres supérieurs : 10 répétitions chaque articulation\n• Membres inférieurs : idem\n• Rachis : rotations douces\n• Respiration libre\n• Chaque mouvement amplitude maximale\n• Temps total : 15-20min\n• 2x/jour idéal",
+      "tags": ["mobilisation", "passive", "quotidien"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-099",
+      "question": "Stimulation électrique fonctionnelle : indications pratiques ?",
+      "reponse": "STIMULATION ÉLECTRIQUE :\n• Stimulation muscles paralysés\n• Amélioration circulation\n• Prévention atrophie\n• Contrôlé par kinésithérapeute\n• Paramètres adaptés\n• Surveillance peau\n• Résultats à long terme",
+      "tags": ["stimulation", "électrique", "muscles"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-100",
+      "question": "Hydrothérapie à domicile : adaptations possibles ?",
+      "reponse": "HYDROTHÉRAPIE MAISON :\n• Baignoire adaptée\n• Température 34-36°C\n• Flotteurs si besoin\n• Exercices avec pesanteur réduite\n• Temps limité 20-30min\n• Séchage immédiat\n• Surveillance fatigue",
+      "tags": ["hydrothérapie", "eau", "rééducation"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-101",
+      "question": "Aromathérapie sécuritaire pour enfant handicapé ?",
+      "reponse": "HUILES ESSENTIELLES :\n• Usage externe seulement\n• Dilution obligatoire\n• Test allergique avant\n• Pas sur muqueuses\n• Éviter épilepsie non contrôlée\n• Professionnel formé\n• Lavande, camomille souvent tolérées",
+      "tags": ["aromathérapie", "naturel", "précautions"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-102",
+      "question": "Phytothérapie adaptée aux problèmes digestifs ?",
+      "reponse": "PLANTES DIGESTIVES :\n• Fenouil : ballonnements\n• Mélisse : spasmes\n• Guimauve : constipation douce\n• Après avis médical\n• Interactions vérifiées\n• Formes adaptées enfants\n• Pas d'automédication",
+      "tags": ["phytothérapie", "plantes", "digestif"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-103",
+      "question": "Médecines complémentaires intéressantes pour paralysie ?",
+      "reponse": "COMPLÉMENTAIRES :\n• Ostéopathie douce\n• Acupuncture (antidouleur)\n• Méditation adaptée\n• Musicothérapie\n• Toucher thérapeutique\n• Après évaluation bénéfices/risques\n• Professionnels formés handicap",
+      "tags": ["complémentaire", "médecine", "alternatives"],
+      "urgence": "basse"
+    },
+    {
+      "id": "SANTE-104",
+      "question": "Traitement douleur chronique chez enfant non verbal ?",
+      "reponse": "DOULEUR CHRONIQUE :\n• Échelles d'évaluation adaptées\n• Traitement échelonné OMS\n• Antidépresseurs/antiépileptiques si douleur neuropathique\n• Méthodes non médicamenteuses\n• Évaluation régulière efficacité\n• Centre douleur si complexe\n• Journal de douleur",
+      "tags": ["douleur", "chronique", "traitement"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-105",
+      "question": "Traitement spasticité : options médicamenteuses et non médicamenteuses ?",
+      "reponse": "TRAITEMENT SPASTICITÉ :\n• MÉDICAMENTS : baclofène, toxine botulique\n• NON MÉDIC : étirements, orthèses, chirurgie\n• Évaluation régulière\n• Objectifs fonctionnels\n• Équipe pluridisciplinaire\n• Adaptation continue\n• Qualité vie priorité",
+      "tags": ["spasticité", "traitement", "options"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-106",
+      "question": "Traitement épilepsie réfractaire : alternatives ?",
+      "reponse": "ÉPILEPSIE RÉFRACTAIRE :\n• Nouveaux antiépileptiques\n• Régime cétogène\n• Stimulation vague\n• Chirurgie si foyer identifié\n• Évaluation centre épileptologie\n• Traitement des comorbidités\n• Support familial",
+      "tags": ["épilepsie", "réfractaire", "traitement"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-107",
+      "question": "Traitement reflux gastro-œsophagien sévère ?",
+      "reponse": "REFLUX SÉVÈRE :\n• Mesures positionnelles\n• Anti-sécrétoires (IPP)\n• Prokinétiques\n• Alimentation adaptée\n• Chirurgie (fundoplicature) si échec\n• Surveillance complications\n• Évaluation ORL si aspirations",
+      "tags": ["reflux", "traitement", "digestif"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-108",
+      "question": "Traitement constipation chronique chez enfant handicapé ?",
+      "reponse": "CONSTIPATION CHRONIQUE :\n• Laxatifs osmotiques (macrogol)\n• Lubrifiants si nécessaire\n• Évacuateurs si fécalome\n• Mesures hygiéno-diététiques\n• Programme toilette\n• Traitement au long cours\n• Surveillance complications",
+      "tags": ["constipation", "traitement", "chronique"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-109",
+      "question": "Traitement troubles sommeil spécifiques au handicap ?",
+      "reponse": "SOMMEIL HANDICAP :\n• Traiter causes (reflux, douleur, apnées)\n• Mélatonine si retard phase\n• Anxiolytiques si anxiété\n• Antidépresseurs si dépression\n• Hygiène sommeil adaptée\n• Évaluation sommeil si nécessaire\n• Support parental",
+      "tags": ["sommeil", "traitement", "troubles"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-110",
+      "question": "Vitamines et minéraux essentiels pour enfant peu exposé au soleil ?",
+      "reponse": "SUPPLÉMENTS :\n• VITAMINE D : 800-1200 UI/jour\n• CALCIUM : 800-1200 mg/jour\n• FER si anémie\n• Vitamines B si alimentation restreinte\n• Zinc si plaies chroniques\n• Sur prescription médicale\n• Surveillance niveaux sanguins",
+      "tags": ["vitamines", "minéraux", "suppléments"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-111",
+      "question": "Choix fauteuil roulant : manuel vs électrique ?",
+      "reponse": "CRITÈRES CHOIX FAUTEUIL :\n• Manuel : autonomie bras, petites distances\n• Électrique : autonomie limitée, longues distances\n• Facteurs : environnement, transport, coût\n• Prise en charge MDPH\n• Essai obligatoire\n• Évolution avec l'âge\n• Maintenance nécessaire",
+      "tags": ["fauteuil", "choix", "équipement"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-112",
+      "question": "Entretien fauteuil quotidien : checklist",
+      "reponse": "ENTRETIEN QUOTIDIEN FAUTEUIL :\n• Vérifier freins\n• Contrôler pneus (pression, usure)\n• Nettoyer coussin\n• Vérifier serrages (roues, accoudoirs)\n• Lubrifier pièces mobiles\n• Inspecter cadre (fissures)\n• Carnet d'entretien",
+      "tags": ["fauteuil", "entretien", "maintenance"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-113",
+      "question": "Réglages fauteuil pour prévention déformations ?",
+      "reponse": "RÉGLAGES PRÉVENTIFS :\n• Assise : bassin neutre\n• Dossier : soutien lombaire\n• Repose-pieds : cuisses horizontales\n• Accoudoirs : avant-bras 90°\n• Appui-tête si instabilité\n• Réévaluation régulière\n• Ajustement par ergothérapeute",
+      "tags": ["fauteuil", "réglages", "prévention"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-114",
+      "question": "Coussin anti-escarre : mousse, gel, air ?",
+      "reponse": "CHOIX COUSSIN :\n• Mousse : prévention bas risque\n• Gel : meilleure répartition pression\n• Air alterné : risque élevé\n• Facteurs : mobilité, incontinence, poids\n• Essai plusieurs jours\n• Adaptation fauteuil\n• Durée vie 2-5 ans",
+      "tags": ["coussin", "escarres", "choix"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-115",
+      "question": "Lit médicalisé : réglages électriques sécurité",
+      "reponse": "LIT MÉDICALISÉ SÉCURITÉ :\n• Hauteur réglable\n• Inclinaison tête/pieds\n• Barrières latérales\n• Freins roues\n• Télécommande sécurisée\n• Entretien électrique\n• Formation utilisateurs",
+      "tags": ["lit", "médicalisé", "sécurité"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-116",
+      "question": "Matelas anti-escarre : types et indications",
+      "reponse": "MATELAS ANTI-ESCARRES :\n• Mousse découpée : prévention\n• Air alterné : traitement\n• Gel : confort additionnel\n• Indication selon risque Braden\n• Adaptation lit\n• Entretien spécifique\n• Durée vie 5-7 ans",
+      "tags": ["matelas", "escarres", "choix"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-117",
+      "question": "Lève-personne : plafond vs mobile ?",
+      "reponse": "LÈVE-PERSONNE CHOIX :\n• Plafond : espace réduit, fixe\n• Mobile : polyvalent, plusieurs pièces\n• Capacité charge 150-200kg\n• Système de sangle adapté\n• Formation obligatoire\n• Entretien régulier\n• Prise en charge possible",
+      "tags": ["lève-personne", "choix", "équipement"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-118",
+      "question": "Matériel bain : siège vs plan de transfert ?",
+      "reponse": "MATÉRIEL BAIN :\n• Siège de bain : stabilité\n• Plan de transfert : mobilité réduite\n• Siège de douche : espace limité\n• Prise en charge MDPH\n• Installation professionnelle\n• Anti-dérapant\n• Température eau contrôlée",
+      "tags": ["bain", "matériel", "adaptation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-119",
+      "question": "Toilettes adaptées : rehausseur vs siège ?",
+      "reponse": "TOILETTES ADAPTÉES :\n• Rehausseur + cadre : autonomie partielle\n• Siège surélevé : transfert facilité\n• Siège douche : hygiène complète\n• Dimensions adaptées\n• Stabilité vérifiée\n• Nettoyage facilité\n• Prise en charge possible",
+      "tags": ["toilettes", "adaptées", "équipement"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-120",
+      "question": "Table de change adulte : critères choix",
+      "reponse": "TABLE DE CHANGE :\n• Hauteur réglable\n• Bords relevés\n• Rangements intégrés\n• Matière lavable\n• Stabilité maximale\n• Dimensions adaptées\n• Roues avec freins",
+      "tags": ["table", "change", "équipement"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-121",
+      "question": "Verticalisateur : bénéfices santé prouvés",
+      "reponse": "BÉNÉFICES VERTICALISATEUR :\n• Os : prévention ostéoporose\n• Circulation : prévention œdèmes\n• Digestion : amélioration transit\n• Respiratoire : expansion pulmonaire\n• Psychologique : changement perspective\n• Début progressif\n• Surveillance tolérance",
+      "tags": ["verticalisateur", "bénéfices", "santé"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-122",
+      "question": "Attelles de nuit : entretien et ajustements",
+      "reponse": "ENTRETIEN ATTELLES :\n• Nettoyage quotidien peau sèche\n• Vérification pression points\n• Ajustement par orthésiste\n• Changement si usure\n• Port progressif\n• Surveillance peau\n• Communication douleurs",
+      "tags": ["attelles", "entretien", "orthèses"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-123",
+      "question": "Corset scoliose : port progressif ?",
+      "reponse": "CORSOLE PORT PROGRESSIF :\n• 1ère semaine : 2h/jour\n• Augmentation 2h tous les 3-4 jours\n• Objectif : prescription (souvent 20h/jour)\n• Surveillance peau\n• Ajustements réguliers\n• Kinésithérapie associée\n• Suivi orthopédique",
+      "tags": ["corset", "scoliose", "port"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-124",
+      "question": "Communication alternative : dispositifs basse/haut technologie",
+      "reponse": "COMMUNICATION ALTERNATIVE :\n• Basse tech : pictogrammes, tableaux\n• Haute tech : synthèse vocale, commande oculaire\n• Évaluation orthophoniste\n• Apprentissage progressif\n• Adaptation continue\n• Intégration tous milieux\n• Financement MDPH",
+      "tags": ["communication", "alternative", "équipement"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-125",
+      "question": "Ordinateur commande adaptée : souris oculaire, joystick ?",
+      "reponse": "COMMANDES ADAPTÉES :\n• Souris oculaire : contrôle par regard\n• Joystick : contrôle moteur résiduel\n• Contacteurs : contrôle par pression\n• Évaluation ergothérapeute\n• Essai plusieurs solutions\n• Formation utilisateur\n• Maintenance spécifique",
+      "tags": ["ordinateur", "commande", "adaptation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-126",
+      "question": "Alarmes pour surveillance nuit : types",
+      "reponse": "ALARMES SURVEILLANCE :\n• Détecteurs mouvement\n• Alarmes sonores (cris, toux)\n• Caméras surveillance\n• Moniteurs respiratoires\n• Alerte sur smartphone\n• Choix selon besoins\n• Respect vie privée",
+      "tags": ["alarmes", "surveillance", "nuit"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-127",
+      "question": "Aides ventilation à domicile : CPAP, BiPAP",
+      "reponse": "VENTILATION DOMICILE :\n• CPAP : pression positive continue\n• BiPAP : deux niveaux pression\n• Indication par pneumologue\n• Formation soignants/famille\n• Entretien rigoureux\n• Alarme surveillance\n• Prise en charge complète",
+      "tags": ["ventilation", "respiratoire", "équipement"],
+      "urgence": "haute"
+    },
+    {
+      "id": "SANTE-128",
+      "question": "Aspirateur mucosités : utilisation hygiénique",
+      "reponse": "ASPIRATION MUQUEUSES :\n• Canules stériles à usage unique\n• Pression adaptée (enfant)\n• Technique aseptique\n• Nettoyage matériel après usage\n• Surveillance réactions\n• Formation obligatoire\n• Stock canules suffisant",
+      "tags": ["aspirateur", "mucosités", "hygiène"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-129",
+      "question": "Pousse-seringue électrique : programmation",
+      "reponse": "POUSSE-SERINGUE :\n• Débit réglé selon prescription\n• Volume total programmé\n• Alarme fin de perfusion\n• Surveillance réactions\n• Changement seringue/sonde 24h\n• Nettoyage externe\n• Vérification piles/batterie",
+      "tags": ["pousse-seringue", "perfusion", "programmation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-130",
+      "question": "Stockage matériel médical : organisation optimale",
+      "reponse": "ORGANISATION STOCKAGE :\n• Zone propre/sale séparée\n• Accès facile\n• Inventaire mensuel\n• Dates péremption visibles\n• Température contrôlée\n• Sécurité enfants/pets\n• Liste fournisseurs urgents",
+      "tags": ["stockage", "matériel", "organisation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-131",
+      "question": "Rôle chaque professionnel : qui fait quoi ?",
+      "reponse": "RÔLES PROFESSIONNELS :\n• Médecin coordinateur : synthèse\n• Kinésithérapeute : motricité\n• Infirmier : soins techniques\n• Ergothérapeute : autonomie\n• Orthophoniste : communication\n• Psychologue : soutien\n• Travailleur social : démarches",
+      "tags": ["professionnels", "rôles", "équipe"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-132",
+      "question": "Communication efficace avec l'équipe soignante ?",
+      "reponse": "COMMUNICATION ÉQUIPE :\n• Cahier de liaison unique\n• Réunions régulières\n• Messages clairs concis\n• Respect planning\n• Échanges constructifs\n• Reconnaissance travail\n• Médiation si conflits",
+      "tags": ["communication", "équipe", "soignants"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-133",
+      "question": "Réunions de coordination : fréquence idéale ?",
+      "reponse": "FRÉQUENCE RÉUNIONS :\n• État stable : trimestriel\n• Évolution rapide : mensuel\n• Hospitalisation : sortie + 1 mois\n• Transition : rapproché\n• Participation famille\n• Compte-rendu écrit\n• Actions définies",
+      "tags": ["réunions", "coordination", "fréquence"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-134",
+      "question": "Transmission informations entre hôpital et domicile ?",
+      "reponse": "TRANSMISSION HÔPITAL-DOMICILE :\n• Compte-rendu sortie détaillé\n• Contacts directs autorisés\n• Dossier médical complet\n• Ordonnances à jour\n• Rendez-vous programmés\n• Équipe relais identifiée\n• Suivi téléphonique 48h",
+      "tags": ["transmission", "hôpital", "domicile"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-135",
+      "question": "Gestion conflits dans l'équipe soignante ?",
+      "reponse": "GESTION CONFLITS :\n• Écoute active chaque partie\n• Clarification rôles\n• Réunion médiation\n• Recherche solution commune\n• Priorité à l'enfant\n• Documentation écrite\n• Recours hiérarchique si nécessaire",
+      "tags": ["conflits", "équipe", "gestion"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-136",
+      "question": "Formation aidants familiaux aux soins techniques",
+      "reponse": "FORMATION AIDANTS :\n• Programme structuré\n• Pratique supervisée\n• Supports écrits\n• Évaluation compétences\n• Mise à jour régulière\n• Soutien continu\n• Reconnaissance difficultés",
+      "tags": ["formation", "aidants", "soins"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-137",
+      "question": "Organisation remplacements soignants vacances/maladie",
+      "reponse": "REMPLACEMENTS SOIGNANTS :\n• Liste suppléants qualifiés\n• Dossier transmission complet\n• Période d'adaptation\n• Contact référent disponible\n• Planning anticipé\n• Coordination équipe\n• Retour débriefing",
+      "tags": ["remplacements", "soignants", "organisation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-138",
+      "question": "Vacances famille avec enfant handicapé lourd",
+      "reponse": "VACANCES ADAPTÉES :\n• Préparation 2 mois avant\n• Dossier médical complet\n• Destination accessible\n• Transport adapté\n• Hébergement équipé\n• Soignants sur place\n• Assurance rapatriement",
+      "tags": ["vacances", "famille", "organisation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-139",
+      "question": "Recrutement auxiliaire de vie qualifié",
+      "reponse": "RECRUTEMENT AVS :\n• Entretien pratique\n• Vérification références\n• Période essai\n• Formation spécifique\n• Contrat clair\n• Évaluation régulière\n• Reconnaissance compétences",
+      "tags": ["recrutement", "auxiliaire", "qualifié"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-140",
+      "question": "Relations avec médecins spécialistes : optimisation",
+      "reponse": "RELATIONS SPÉCIALISTES :\n• Dossier synthèse fourni\n• Questions écrites préalables\n• Respect temps consultation\n• Compte-rendu demandé\n• Communication entre spécialistes\n• Coordination par médecin traitant\n• Second avis si doute",
+      "tags": ["médecins", "spécialistes", "relations"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-141",
+      "question": "Demander un second avis médical : comment procéder ?",
+      "reponse": "SECOND AVIS :\n• Droit du patient\n• Dossier médical complet\n• Mutuelle remboursement possible\n• Choix spécialiste reconnu\n• Questions précises\n• Comparaison avis\n• Décision éclairée",
+      "tags": ["second avis", "médical", "droit"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-142",
+      "question": "Hôpital de jour : indications et bénéfices",
+      "reponse": "HÔPITAL DE JOUR :\n• Bilans pluridisciplinaires\n• Rééducation intensive\n• Respite care (répit)\n• Éducation thérapeutique\n• Socialisation\n• Transitions\n• Prise en charge globale",
+      "tags": ["hôpital jour", "indications", "bénéfices"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-143",
+      "question": "SSR (Soins de Suite) : critères admission",
+      "reponse": "SSR ADMISSION :\n• Post-opératoire\n• Rééducation lourde\n• Aggravation état\n• Besoins pluridisciplinaires\n• Projet défini\n• Durée limitée\n• Retour domicile prévu",
+      "tags": ["SSR", "admission", "critères"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-144",
+      "question": "Soins palliatifs pédiatriques : quand y penser ?",
+      "reponse": "SOINS PALLIATIFS PÉDIATRIQUES :\n• Maladie évolutive\n• Symptômes réfractaires\n• Qualité vie prioritaire\n• Soutien global famille\n• Équipe spécialisée\n• Domicile possible\n• Accompagnement long",
+      "tags": ["palliatifs", "pédiatrie", "soutien"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-145",
+      "question": "Accompagnement fin de vie à domicile : organisation",
+      "reponse": "FIN DE VIE DOMICILE :\n• Équipe spécialisée 24h/24\n• Matériel nécessaire\n• Soutien psychologique\n• Coordination soignants\n• Respect volontés\n• Confort maximal\n• Deuil accompagné",
+      "tags": ["fin vie", "domicile", "organisation"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-146",
+      "question": "Expliquer le handicap à son enfant : selon âge",
+      "reponse": "EXPLICATION HANDICAP :\n• 0-3 ans : ressentis, douceur\n• 4-6 ans : mots simples, positiver\n• 7-12 ans : explications médicales adaptées\n• 13-18 ans : autonomie, avenir\n• Supports : livres, dessins\n• Réponses honnêtes\n• Valoriser capacités",
+      "tags": ["explication", "handicap", "enfant"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-147",
+      "question": "Développer autonomie selon capacités réelles",
+      "reponse": "AUTONOMIE DÉVELOPPEMENT :\n• Objectifs progressifs\n• Matériel adapté\n• Temps nécessaire\n• Encouragement\n• Acceptation limites\n• Célébration progrès\n• Adaptation continue",
+      "tags": ["autonomie", "développement", "capacités"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-148",
+      "question": "Apprentissage auto-soins : alimentation, habillage",
+      "reponse": "AUTO-SOINS APPRENTISSAGE :\n• Découpage étapes\n• Matériel adapté (couverts, vêtements)\n• Guidance diminuée progressivement\n• Répétition\n• Patience\n• Sécurité prioritaire\n• Valorisation réussites",
+      "tags": ["auto-soins", "apprentissage", "autonomie"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-149",
+      "question": "Éducation des frères et sœurs au handicap",
+      "reponse": "FRÈRES ET SŒURS :\n• Parler ouvertement\n• Impliquer selon âge\n• Temps individuel chaque enfant\n• Réponses questions\n• Surveillance jalousie\n• Groupes fratrie\n• Reconnaissance rôle",
+      "tags": ["fratrie", "éducation", "handicap"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-150",
+      "question": "Préparation à l'adolescence avec handicap",
+      "reponse": "ADOLESCENCE HANDICAP :\n• Corps qui change\n• Sexualité abordée\n• Autonomie croissante\n• Projet d'avenir\n• Relations sociales\n• Émotions intenses\n• Accompagnement adapté",
+      "tags": ["adolescence", "préparation", "handicap"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-151",
+      "question": "Sexualité et handicap : accompagnement",
+      "reponse": "SEXUALITÉ HANDICAP :\n• Information adaptée\n• Intimité respectée\n• Prévention abus\n• Contraception si nécessaire\n• Questions légitimes\n• Professionnels formés\n• Vie affective valorisée",
+      "tags": ["sexualité", "handicap", "accompagnement"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-152",
+      "question": "Transition vers médecine adulte : préparation",
+      "reponse": "TRANSITION MÉDECINE ADULTE :\n• Dès 14-16 ans\n• Dossier transfert complet\n• Rencontre nouveaux médecins\n• Autonomisation décisions\n• Accompagnement progressif\n• Réseau adulte identifié\n• Suivi assuré",
+      "tags": ["transition", "adulte", "médecine"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-153",
+      "question": "Créer un dossier médical que l'enfant comprendra",
+      "reponse": "DOSSIER ENFANT COMPRÉHENSIBLE :\n• Pictogrammes\n• Photos\n• Langage simple\n• Parties importantes\n• Rôles soignants\n• Émotions associées\n• Outil d'autonomie",
+      "tags": ["dossier", "enfant", "compréhensible"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-154",
+      "question": "Consentement aux soins chez enfant handicapé",
+      "reponse": "CONSENTEMENT ENFANT :\n• Information adaptée\n• Respect refus quand possible\n• Explications claires\n• Temps nécessaire\n• Soutien présence\n• Évaluation capacité compréhension\n• Décision partagée",
+      "tags": ["consentement", "soins", "enfant"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-155",
+      "question": "Droits du patient enfant : spécificités",
+      "reponse": "DROITS PATIENT ENFANT :\n• Accès dossier médical\n• Consentement éclairé\n• Choix thérapeutiques\n• Confidentialité\n• Information adaptée\n• Accompagnement\n• Recours possibles",
+      "tags": ["droits", "patient", "enfant"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-156",
+      "question": "Impliquer l'enfant dans les décisions de soins",
+      "reponse": "IMPLICATION DÉCISIONS :\n• Choix limités proposés\n• Explications adaptées\n• Prise en compte préférences\n• Temps réflexion\n• Soutien expression\n• Respect volontés\n• Autonomie progressive",
+      "tags": ["implication", "décisions", "soins"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-157",
+      "question": "Projet de vie incluant la santé : rédaction",
+      "reponse": "PROJET DE VIE SANTÉ :\n• Besoins identifiés\n• Souhaits exprimés\n• Objectifs réalisables\n• Ressources disponibles\n• Plan d'action\n• Révision régulière\n• Coordination soignants",
+      "tags": ["projet vie", "santé", "rédaction"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-158",
+      "question": "Directives anticipées en pédiatrie : possible ?",
+      "reponse": "DIRECTIVES ANTICIPÉES PÉDIATRIE :\n• Discussions anticipées\n• Valeurs famille\n• Souhaits soins\n• Document écrit\n• Révision régulière\n• Communication équipe\n• Respect volontés",
+      "tags": ["directives", "anticipées", "pédiatrie"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-159",
+      "question": "Télémédecine : avantages pour suivi handicap",
+      "reponse": "TÉLÉMÉDECINE AVANTAGES :\n• Consultations à distance\n• Économie temps/énergie\n• Suivi rapproché\n• Accès spécialistes\n• Dossier partagé\n• Formation en ligne\n• Coordination optimisée",
+      "tags": ["télémédecine", "avantages", "suivi"],
+      "urgence": "normale"
+    },
+    {
+      "id": "SANTE-160",
+      "question": "Groupes de soutien maladies rares : bénéfices",
+      "reponse": "GROUPES SOUTIEN :\n• Échanges expériences\n• Informations actualisées\n• Soutien émotionnel\n• Ressources spécifiques\n• Plaidoyer collectif\n• Recherche participative\n• Sentiment communauté",
+      "tags": ["groupes", "soutien", "maladies rares"],
+      "urgence": "basse"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{% extends 'dashboard/base.html' %}
+
+{% block title %}Matériel Gratuit - HandiHelper{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- En-tête -->
+    <div class="text-center mb-5">
+        <h1 class="gradient-text fw-bold mb-3">🤝 Matériel Gratuit pour Mamans</h1>
+        <p class="lead">Plateforme de don entre parents. Recevez ou donnez du matériel adapté.</p>
+
+        <div class="d-flex justify-content-center gap-3 mt-4 flex-wrap">
+            <button class="btn btn-outline-primary active" onclick="filterMateriel('all')">Tout voir</button>
+            <button class="btn btn-outline-primary" onclick="filterMateriel('mobilite')">🦽 Mobilité</button>
+            <button class="btn btn-outline-primary" onclick="filterMateriel('confort')">🛋️ Confort</button>
+            <button class="btn btn-outline-primary" onclick="filterMateriel('activites')">🎮 Activités</button>
+        </div>
+    </div>
+
+    <!-- Bouton WhatsApp -->
+    <div class="card glass-card mb-5 p-4">
+        <div class="card-body text-center">
+            <h4 class="gradient-text fw-bold mb-3">📱 Contact Direct WhatsApp</h4>
+            <p class="mb-4">Intéressé par un matériel ? Contactez-nous directement !</p>
+            <a href="https://wa.me/33612345678?text=Bonjour%20HandiHelper%20!%20Je%20suis%20int%C3%A9ress%C3%A9%20par%20votre%20mat%C3%A9riel."
+               target="_blank"
+               class="btn btn-success btn-lg">
+                <i class="fab fa-whatsapp me-2"></i>
+                Contacter sur WhatsApp
+            </a>
+            <p class="text-muted mt-2 small">Réponse garantie sous 24h</p>
+        </div>
+    </div>
+
+    <!-- Liste des matériels -->
+    <div class="row g-4" id="materielsList">
+        <!-- Matériel 1 -->
+        <div class="col-md-6 col-lg-4" data-categorie="mobilite">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between mb-3">
+                        <span class="badge bg-success">Neuf</span>
+                        <span class="badge bg-info">Disponible</span>
+                    </div>
+                    <h5 class="card-title fw-bold">Fauteuil Roulant Pédiatrique</h5>
+                    <p class="card-text text-muted">Fauteuil léger ajustable pour enfant 4-8 ans, parfait pour les déplacements quotidiens.</p>
+                    <div class="mt-3">
+                        <small class="text-muted"><i class="fas fa-tag me-1"></i> Mobilité</small>
+                    </div>
+                    <button class="btn btn-primary w-100 mt-3" onclick="reserverMateriel('Fauteuil Roulant Pédiatrique')">
+                        <i class="fas fa-gift me-2"></i>Je suis intéressé
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Matériel 2 -->
+        <div class="col-md-6 col-lg-4" data-categorie="confort">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between mb-3">
+                        <span class="badge bg-warning text-dark">Bon état</span>
+                        <span class="badge bg-info">Disponible</span>
+                    </div>
+                    <h5 class="card-title fw-bold">Coussin de Positionnement</h5>
+                    <p class="card-text text-muted">Coussin ergonomique mémoire de forme pour un bon maintien en position assise.</p>
+                    <div class="mt-3">
+                        <small class="text-muted"><i class="fas fa-tag me-1"></i> Confort</small>
+                    </div>
+                    <button class="btn btn-primary w-100 mt-3" onclick="reserverMateriel('Coussin de Positionnement')">
+                        <i class="fas fa-gift me-2"></i>Je suis intéressé
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Matériel 3 -->
+        <div class="col-md-6 col-lg-4" data-categorie="communication">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between mb-3">
+                        <span class="badge bg-secondary">Usage</span>
+                        <span class="badge bg-info">Disponible</span>
+                    </div>
+                    <h5 class="card-title fw-bold">Tablette de Communication</h5>
+                    <p class="card-text text-muted">Tablette Android avec applications de communication alternative (CAA) pré-installées.</p>
+                    <div class="mt-3">
+                        <small class="text-muted"><i class="fas fa-tag me-1"></i> Communication</small>
+                    </div>
+                    <button class="btn btn-primary w-100 mt-3" onclick="reserverMateriel('Tablette de Communication')">
+                        <i class="fas fa-gift me-2"></i>Je suis intéressé
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Matériel 4 -->
+        <div class="col-md-6 col-lg-4" data-categorie="mobilite">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between mb-3">
+                        <span class="badge bg-warning text-dark">Bon état</span>
+                        <span class="badge bg-secondary">Réservé</span>
+                    </div>
+                    <h5 class="card-title fw-bold">Tricycle Adapté</h5>
+                    <p class="card-text text-muted">Tricycle avec support dorsal et ceintures de sécurité, idéal pour la rééducation.</p>
+                    <div class="mt-3">
+                        <small class="text-muted"><i class="fas fa-tag me-1"></i> Mobilité</small>
+                    </div>
+                    <button class="btn btn-secondary w-100 mt-3" disabled>
+                        <i class="fas fa-clock me-2"></i>Déjà réservé
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Matériel 5 -->
+        <div class="col-md-6 col-lg-4" data-categorie="activites">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between mb-3">
+                        <span class="badge bg-success">Neuf</span>
+                        <span class="badge bg-info">Disponible</span>
+                    </div>
+                    <h5 class="card-title fw-bold">Jeux Sensoriels</h5>
+                    <p class="card-text text-muted">Kit complet de jeux pour stimulation sensorielle : textures, sons, couleurs.</p>
+                    <div class="mt-3">
+                        <small class="text-muted"><i class="fas fa-tag me-1"></i> Activités</small>
+                    </div>
+                    <button class="btn btn-primary w-100 mt-3" onclick="reserverMateriel('Jeux Sensoriels')">
+                        <i class="fas fa-gift me-2"></i>Je suis intéressé
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte Don -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-2 border-dashed">
+                <div class="card-body text-center d-flex flex-column justify-content-center">
+                    <div class="rounded-circle bg-primary p-4 mx-auto mb-3" style="width: 80px; height: 80px;">
+                        <i class="fas fa-plus fa-2x text-white"></i>
+                    </div>
+                    <h5 class="fw-bold mb-2">Vous avez du matériel à donner ?</h5>
+                    <p class="text-muted mb-4">Aidez une autre maman en donnant votre matériel inutilisé</p>
+                    <button class="btn btn-outline-primary" onclick="montrerFormulaireDon()">
+                        <i class="fas fa-hand-holding-heart me-2"></i>Proposer un don
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Comment ça marche -->
+    <div class="card mt-5 border-0 shadow">
+        <div class="card-body p-5">
+            <h3 class="gradient-text fw-bold text-center mb-4">📋 Comment ça marche ?</h3>
+            <div class="row g-4">
+                <div class="col-md-4 text-center">
+                    <div class="rounded-circle bg-primary p-3 d-inline-block mb-3">
+                        <i class="fas fa-search fa-2x text-white"></i>
+                    </div>
+                    <h5>1. Parcourez</h5>
+                    <p>Consultez la liste des matériels disponibles gratuitement</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="rounded-circle bg-primary p-3 d-inline-block mb-3">
+                        <i class="fas fa-comment-alt fa-2x text-white"></i>
+                    </div>
+                    <h5>2. Contactez</h5>
+                    <p>Contactez-nous via WhatsApp pour exprimer votre intérêt</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="rounded-circle bg-primary p-3 d-inline-block mb-3">
+                        <i class="fas fa-truck fa-2x text-white"></i>
+                    </div>
+                    <h5>3. Recevez</h5>
+                    <p>Organisons ensemble la récupération du matériel</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Réservation -->
+<div class="modal fade" id="reservationModal">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-body p-5 text-center">
+                <i class="fas fa-check-circle fa-4x text-success mb-4"></i>
+                <h3 class="text-primary fw-bold mb-3">✅ Intérêt enregistré !</h3>
+                <p class="mb-4" id="modalMessage"></p>
+                <a href="https://wa.me/33612345678" target="_blank" class="btn btn-success btn-lg">
+                    <i class="fab fa-whatsapp me-2"></i>Continuer sur WhatsApp
+                </a>
+                <button class="btn btn-outline-secondary mt-3" data-bs-dismiss="modal">
+                    Fermer
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// Filtrage par catégorie
+function filterMateriel(categorie) {
+    // Mettre à jour les boutons
+    document.querySelectorAll('.btn-outline-primary').forEach(btn => {
+        btn.classList.remove('active');
+    });
+    event.target.classList.add('active');
+
+    // Filtrer les cartes
+    const cartes = document.querySelectorAll('#materielsList > div');
+    cartes.forEach(carte => {
+        if (categorie === 'all') {
+            carte.style.display = 'block';
+        } else {
+            const catCarte = carte.getAttribute('data-categorie');
+            if (catCarte === categorie) {
+                carte.style.display = 'block';
+            } else {
+                carte.style.display = 'none';
+            }
+        }
+    });
+}
+
+// Réserver un matériel
+function reserverMateriel(nomMateriel) {
+    document.getElementById('modalMessage').innerHTML =
+        `Vous êtes intéressé par : <strong>${nomMateriel}</strong><br><br>
+        Cliquez sur le bouton WhatsApp pour finaliser votre demande.`;
+
+    // Ouvrir le modal
+    const modal = new bootstrap.Modal(document.getElementById('reservationModal'));
+    modal.show();
+}
+
+// Afficher formulaire de don
+function montrerFormulaireDon() {
+    alert(` Merci pour votre générosité !\n\nPour proposer un don :
+1. Préparez 2-3 photos du matériel
+2. Notez sa marque, modèle et état
+3. Contactez-nous sur WhatsApp avec ces informations`);
+
+    // Redirection WhatsApp après 2 secondes
+    setTimeout(() => {
+        window.open('https://wa.me/33612345678?text=Bonjour%20!%20Je%20souhaite%20donner%20du%20mat%C3%A9riel.', '_blank');
+    }, 2000);
+}
+</script>
+{% endblock %}

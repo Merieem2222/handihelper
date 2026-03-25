@@ -1,0 +1,88 @@
+{% extends 'dashboard/base.html' %}
+
+{% block title %}Modifier l'article - HandiHelper{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <div class="glass-card p-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1 class="gradient-text fw-bold mb-0">
+                <i class="fas fa-edit me-2"></i>Modifier l'article
+            </h1>
+            <a href="{% url 'article_detail' article.slug %}" class="btn btn-outline-primary">
+                <i class="fas fa-eye me-2"></i>Voir l'article
+            </a>
+        </div>
+
+        <form method="post">
+            {% csrf_token %}
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Titre *</label>
+                <input type="text" name="titre" class="form-control"
+                       value="{{ article.titre }}" required>
+            </div>
+
+            <div class="row g-3 mb-3">
+                <div class="col-md-4">
+                    <label class="form-label fw-semibold">Catégorie</label>
+                    <select name="categorie" class="form-select">
+                        <option value="">-- Choisir --</option>
+                        {% for categorie in categories %}
+                        <option value="{{ categorie.id }}"
+                                {% if article.categorie.id == categorie.id %}selected{% endif %}>
+                            {{ categorie.nom }}
+                        </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label fw-semibold">Niveau</label>
+                    <select name="niveau" class="form-select">
+                        {% for key, label in niveaux %}
+                        <option value="{{ key }}"
+                                {% if article.niveau == key %}selected{% endif %}>
+                            {{ label }}
+                        </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label fw-semibold">Temps de lecture (minutes)</label>
+                    <input type="number" name="temps_lecture" class="form-control"
+                           value="{{ article.temps_lecture }}" min="1" max="60">
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Résumé</label>
+                <textarea name="resume" class="form-control" rows="2">{{ article.resume }}</textarea>
+                <small class="text-muted">Court résumé qui apparaîtra dans la liste</small>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Contenu *</label>
+                <textarea name="contenu" class="form-control" rows="15" required>{{ article.contenu }}</textarea>
+                <small class="text-muted">Utilisez **texte** pour le gras et sauts de ligne pour les paragraphes</small>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Commentaire sur la modification (optionnel)</label>
+                <textarea name="commentaire_modification" class="form-control" rows="2"
+                          placeholder="Pourquoi avez-vous modifié cet article ?"></textarea>
+            </div>
+
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-gradient">
+                    <i class="fas fa-save me-2"></i>Enregistrer les modifications
+                </button>
+                <a href="{% url 'article_detail' article.slug %}" class="btn btn-outline-secondary">
+                    Annuler
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

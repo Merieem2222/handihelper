@@ -1,0 +1,325 @@
+{% extends 'dashboard/base.html' %}
+{% load static %}
+
+{% block title %}Tableau de Bord - HandiHelper{% endblock %}
+
+{% block extra_css %}
+<style>
+    .welcome-card {
+        background: var(--primary-gradient);
+        color: white;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .stat-card {
+        transition: var(--transition);
+        cursor: pointer;
+    }
+
+    .stat-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .activity-card {
+        border-left: 5px solid;
+        transition: var(--transition);
+    }
+
+    .activity-card:hover {
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    }
+
+    .progress-ring {
+        width: 80px;
+        height: 80px;
+    }
+
+    .module-icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+
+    .fun-fact {
+        background: rgba(245, 158, 11, 0.1);
+        border-left: 4px solid var(--accent-color);
+    }
+
+    .gamification-badge {
+        display: inline-block;
+        padding: 5px 15px;
+        background: var(--secondary-gradient);
+        color: white;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="welcome-card p-5 mb-4">
+    <div class="row align-items-center">
+        <div class="col-lg-8">
+            <h1 class="display-5 fw-bold mb-3">Bonjour, Super Maman ! 👋</h1>
+            <p class="lead mb-4">Vous accompagnez votre enfant avec amour chaque jour. Nous sommes là pour vous soutenir dans ce beau chemin.</p>
+            <div class="d-flex gap-3">
+                <a href="{% url 'chat' %}" class="btn btn-light btn-gradient-pulse">
+                    <i class="fas fa-robot me-2"></i>Parler à HandiBot
+                </a>
+                <a href="{% url 'donateurs' %}" class="btn btn-outline-light">
+                    <i class="fas fa-gift me-2"></i>Matériel Gratuit
+                </a>
+            </div>
+        </div>
+        <div class="col-lg-4 text-center">
+            <div class="floating">
+                <i class="fas fa-heart fa-5x text-white opacity-75"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <!-- Stats Cards -->
+    <div class="col-xl-3 col-md-6">
+        <div class="glass-card stat-card p-4" onclick="showConfetti()">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                    <h6 class="text-muted mb-1">Questions Posées</h6>
+                    <h2 class="mb-0 gradient-text">47</h2>
+                </div>
+                <div class="rounded-circle bg-gradient p-3">
+                    <i class="fas fa-comment-dots fa-lg text-white"></i>
+                </div>
+            </div>
+            <div class="gamification-badge">+5 Étoiles aujourd'hui </div>
+        </div>
+    </div>
+
+    <div class="col-xl-3 col-md-6">
+        <div class="glass-card stat-card p-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                    <h6 class="text-muted mb-1">Progrès Hebdo</h6>
+                    <h2 class="mb-0 gradient-text">68%</h2>
+                </div>
+                <div class="progress-ring">
+                    <svg viewBox="0 0 36 36">
+                        <path d="M18 2.0845
+                            a 15.9155 15.9155 0 0 1 0 31.831
+                            a 15.9155 15.9155 0 0 1 0 -31.831"
+                            fill="none"
+                            stroke="url(#gradient)"
+                            stroke-width="3"
+                            stroke-dasharray="68, 100"/>
+                        <defs>
+                            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#8B5CF6"/>
+                                <stop offset="100%" stop-color="#EC4899"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+            <small class="text-success">+12% vs semaine dernière </small>
+        </div>
+    </div>
+
+    <div class="col-xl-3 col-md-6">
+        <div class="glass-card stat-card p-4" onclick="alert(' Bonus débloqué ! Continuez comme ça !')">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                    <h6 class="text-muted mb-1">Matériel Disponible</h6>
+                    <h2 class="mb-0 gradient-text">12</h2>
+                </div>
+                <div class="rounded-circle bg-warning p-3">
+                    <i class="fas fa-gift fa-lg text-white"></i>
+                </div>
+            </div>
+            <span class="badge bg-success">Gratuit</span>
+        </div>
+    </div>
+
+    <div class="col-xl-3 col-md-6">
+        <div class="glass-card stat-card p-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                    <h6 class="text-muted mb-1">Points d'Énergie</h6>
+                    <h2 class="mb-0 gradient-text">850</h2>
+                </div>
+                <div class="rounded-circle bg-success p-3">
+                    <i class="fas fa-bolt fa-lg text-white"></i>
+                </div>
+            </div>
+            <div class="progress" style="height: 6px;">
+                <div class="progress-bar bg-gradient" style="width: 85%"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mt-2">
+    <!-- Modules Principaux -->
+    <div class="col-lg-8">
+        <div class="glass-card p-4 h-100">
+            <h4 class="gradient-text fw-bold mb-4"> Vos Modules HandiHelper</h4>
+
+            <div class="row g-3">
+                {% for module in modules %}
+                <div class="col-md-6">
+                    <div class="activity-card p-4 glass-card"
+                         onclick="window.location.href='#module-{{ module.id }}'"
+                         style="border-left-color: {{ module.color }};">
+                        <div class="d-flex align-items-center">
+                            <div class="module-icon me-3" style="color: {{ module.color }};">
+                                {{ module.icon|safe }}
+                            </div>
+                            <div>
+                                <h5 class="mb-1">{{ module.name }}</h5>
+                                <p class="text-muted mb-0 small">{{ module.description }}</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-sm mt-3"
+                                style="background: {{ module.color }}; color: white;">
+                            Explorer
+                        </button>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <!-- Jeu Ludique -->
+            <div class="mt-4 p-4 fun-fact rounded">
+                <h5><i class="fas fa-gamepad me-2"></i>Mini-Jeu du Jour</h5>
+                <p>Devinez l'activité : "Je stimule la motricité fine et je fais du bruit. Qui suis-je ?"</p>
+                <button class="btn btn-sm btn-gradient" onclick="document.getElementById('reponse').style.display='block'">
+                    Voir la réponse
+                </button>
+                <p id="reponse" class="mt-2" style="display:none;">
+                    <strong>🎉 Les maracas maison !</strong> Remplissez des bouteilles avec du riz et décorez-les.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chat Rapide & Activités -->
+    <div class="col-lg-4">
+        <!-- Chat Rapide -->
+        <div class="glass-card p-4 mb-4">
+            <h5 class="gradient-text fw-bold mb-3">
+                <i class="fas fa-bolt me-2"></i>Chat Express
+            </h5>
+            <div class="input-group mb-3">
+                <input type="text" class="form-control"
+                       placeholder="Votre question rapide..."
+                       id="quickQuestion">
+                <button class="btn btn-gradient" onclick="envoyerQuestion()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="quick-suggestions">
+                <small class="text-muted d-block mb-2">Questions fréquentes :</small>
+                <button class="btn btn-sm btn-outline-secondary me-2 mb-2"
+                        onclick="poserQuestion('Activités sensorielles pour enfant 4 ans')">
+                    Activités 4 ans
+                </button>
+                <button class="btn btn-sm btn-outline-secondary mb-2"
+                        onclick="poserQuestion('Comment calmer une crise sensorielle')">
+                    Calmer crise
+                </button>
+            </div>
+        </div>
+
+        <!-- Dernières Activités -->
+        <div class="glass-card p-4">
+            <h5 class="gradient-text fw-bold mb-3">
+                <i class="fas fa-history me-2"></i>Votre Progression
+            </h5>
+            <div class="timeline">
+                {% for activity in activities %}
+                <div class="d-flex mb-3">
+                    <div class="flex-shrink-0">
+                        <div class="rounded-circle bg-gradient p-2">
+                            <i class="fas fa-{{ activity.icon }} text-white"></i>
+                        </div>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                        <h6 class="mb-0">{{ activity.title }}</h6>
+                        <small class="text-muted">{{ activity.time }}</small>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            <button class="btn btn-gradient w-100 mt-3" onclick="showConfetti()">
+                <i class="fas fa-trophy me-2"></i>Voir mes Récompenses
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Récompense -->
+<div class="modal fade" id="rewardModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content glass-card border-0">
+            <div class="modal-body text-center p-5">
+                <div class="pulse-animation">
+                    <i class="fas fa-trophy fa-4x gradient-text mb-4"></i>
+                </div>
+                <h3 class="gradient-text fw-bold mb-3">🎊 Félicitations !</h3>
+                <p class="mb-4">Vous avez débloqué le badge "Super Maman Engagée" !</p>
+                <button class="btn btn-gradient" data-bs-dismiss="modal">
+                    Continuer l'aventure
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+function envoyerQuestion() {
+    const question = document.getElementById('quickQuestion').value;
+    if (question.trim()) {
+        // Animation
+        document.getElementById('quickQuestion').value = '';
+
+        // Simuler réponse
+        setTimeout(() => {
+            alert(`🤖 HandiBot : "Merci pour votre question ! Je prépare une réponse personnalisée..."`);
+            showConfetti();
+        }, 500);
+    }
+}
+
+function poserQuestion(question) {
+    document.getElementById('quickQuestion').value = question;
+    envoyerQuestion();
+}
+
+// Ouvrir modal récompense toutes les 3 visites
+if (!sessionStorage.getItem('visitCount')) {
+    sessionStorage.setItem('visitCount', 0);
+}
+let visits = parseInt(sessionStorage.getItem('visitCount')) + 1;
+sessionStorage.setItem('visitCount', visits);
+
+if (visits % 3 === 0) {
+    setTimeout(() => {
+        new bootstrap.Modal(document.getElementById('rewardModal')).show();
+    }, 2000);
+}
+
+// Animation survol cartes
+document.querySelectorAll('.stat-card').forEach(card => {
+    card.addEventListener('mouseenter', function() {
+        this.style.transform = 'translateY(-5px) scale(1.02)';
+    });
+    card.addEventListener('mouseleave', function() {
+        this.style.transform = 'translateY(0) scale(1)';
+    });
+});
+</script>
+{% endblock %}

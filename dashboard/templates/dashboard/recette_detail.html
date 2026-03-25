@@ -1,0 +1,148 @@
+{% extends 'dashboard/base.html' %}
+
+{% block title %}{{ recette.nom }} - HandiHelper{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Bouton retour -->
+    <div class="mb-4">
+        <a href="{% url 'recettes' %}" class="btn btn-outline-primary">
+            <i class="fas fa-arrow-left me-2"></i>Retour aux recettes
+        </a>
+    </div>
+
+    <!-- Recette -->
+    <div class="glass-card p-4">
+        <!-- En-tête -->
+        <div class="row align-items-center mb-4">
+            <div class="col-md-8">
+                <h1 class="gradient-text fw-bold">{{ recette.nom }}</h1>
+                <p class="text-muted">{{ recette.description }}</p>
+            </div>
+            <div class="col-md-4 text-end">
+                <a href="{% url 'ajouter_favori' 'recette' recette.id %}"
+                   class="btn btn-danger">
+                    <i class="far fa-heart me-2"></i>Favori ({{ recette.favoris }})
+                </a>
+            </div>
+        </div>
+
+        <!-- Image -->
+        {% if recette.get_image_url %}
+        <div class="mb-4 text-center">
+            <img src="{{ recette.get_image_url }}"
+                 alt="{{ recette.nom }}"
+                 class="img-fluid rounded"
+                 style="max-height: 400px; object-fit: cover;">
+        </div>
+        {% endif %}
+
+        <!-- Métadonnées -->
+        <div class="row g-3 mb-4">
+            <div class="col-md-3">
+                <div class="glass-card p-3 text-center">
+                    <i class="fas fa-clock fa-2x text-primary mb-2"></i>
+                    <h5 class="mb-1">{{ recette.temps_preparation }} min</h5>
+                    <small class="text-muted">Préparation</small>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="glass-card p-3 text-center">
+                    <i class="fas fa-fire fa-2x text-warning mb-2"></i>
+                    <h5 class="mb-1">{{ recette.temps_cuisson }} min</h5>
+                    <small class="text-muted">Cuisson</small>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="glass-card p-3 text-center">
+                    <i class="fas fa-users fa-2x text-success mb-2"></i>
+                    <h5 class="mb-1">{{ recette.nombre_personnes }}</h5>
+                    <small class="text-muted">Personnes</small>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="glass-card p-3 text-center">
+                    <i class="fas fa-utensils fa-2x text-info mb-2"></i>
+                    <h5 class="mb-1">{{ recette.tentatives }}</h5>
+                    <small class="text-muted">Tentatives</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Adapté pour -->
+        {% if recette.adapte_pour %}
+        <div class="alert alert-info mb-4">
+            <h5><i class="fas fa-heart me-2"></i>Adapté pour</h5>
+            <p class="mb-0">{{ recette.adapte_pour }}</p>
+        </div>
+        {% endif %}
+
+        <!-- Ingrédients -->
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="glass-card p-4 h-100">
+                    <h4 class="gradient-text fw-bold mb-3">
+                        <i class="fas fa-shopping-basket me-2"></i>Ingrédients
+                    </h4>
+                    <ul class="list-unstyled">
+                        {% for ingredient in recette.get_ingredients_list %}
+                        <li class="mb-2">
+                            <i class="fas fa-check text-success me-2"></i>
+                            {{ ingredient }}
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Étapes -->
+            <div class="col-lg-6">
+                <div class="glass-card p-4 h-100">
+                    <h4 class="gradient-text fw-bold mb-3">
+                        <i class="fas fa-list-ol me-2"></i>Préparation
+                    </h4>
+                    <ol>
+                        {% for etape in recette.get_etapes_list %}
+                        <li class="mb-3">
+                            {{ etape }}
+                        </li>
+                        {% endfor %}
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Conseils -->
+        {% if recette.conseils %}
+        <div class="glass-card p-4 mt-4">
+            <h4 class="gradient-text fw-bold mb-3">
+                <i class="fas fa-lightbulb me-2"></i>Conseils et astuces
+            </h4>
+            <p>{{ recette.conseils|linebreaks }}</p>
+        </div>
+        {% endif %}
+
+        <!-- Auteur -->
+        <div class="d-flex align-items-center border-top pt-4 mt-4">
+            <div class="rounded-circle bg-primary p-3 me-3">
+                <i class="fas fa-user-edit fa-lg text-white"></i>
+            </div>
+            <div>
+                <h6 class="mb-1">Recette proposée par</h6>
+                <p class="text-muted mb-0">
+                    {{ recette.auteur.username|default:"Équipe HandiHelper" }}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.glass-card {
+    transition: transform 0.3s ease;
+}
+.glass-card:hover {
+    transform: translateY(-3px);
+}
+</style>
+{% endblock %}

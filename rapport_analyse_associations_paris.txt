@@ -1,0 +1,43 @@
+======================================================================
+RAPPORT COMPLET D'ANALYSE DES ASSOCIATIONS RNA DE PARIS
+======================================================================
+
+1.  DONNÉES GÉNÉRALES
+   • Nombre total d'associations : 168025
+   • Période couverte : 1900.0 - 2009.0
+   • Associations actives : 128444
+   • Associations dissoutes : 19830
+
+2. RÉPARTITION GÉOGRAPHIQUE
+   1. 016e arrondissement : 12234 associations
+   2. 015e arrondissement : 11814 associations
+   3. 008e arrondissement : 11219 associations
+   4. 018e arrondissement : 10625 associations
+   5. 011e arrondissement : 10533 associations
+
+3.  ÉVOLUTION TEMPORELLE
+   • 19.000s : 119247 associations
+   • 20.000s : 37069 associations
+
+4.  TYPES D'ASSOCIATIONS
+   • Associations simples : 162644
+   • Unions d'associations : 3129
+   • Fédérations : 2252
+
+5.  ASSOCIATIONS REMARQUABLES
+   • Plus ancienne : CAISSE DES ORPHELINS DU 1ER ARRONDISSEMENT... (1900)
+   • Associations sportives : 7695
+   • Associations culturelles : 21193
+
+6.  ANALYSE THÉMATIQUE DES OBJETS
+   • Éducation : 2475 associations
+   • Social : 6452 associations
+   • Religieux : 237 associations
+   • Art : 28473 associations
+   • Jeunesse : 582 associations
+   • Famille : 1623 associations
+   • Patronage : 26 associations
+
+======================================================================
+FIN DU RAPPORT
+======================================================================

@@ -1,0 +1,297 @@
+{% extends 'dashboard/base.html' %}
+
+{% block title %}Recettes Adaptées - HandiHelper{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- En-tête -->
+    <div class="glass-card p-4 mb-4">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h1 class="gradient-text fw-bold mb-2"> Recettes Adaptées</h1>
+                <p class="text-muted mb-0">Des recettes spécialement conçues pour les besoins nutritionnels des enfants handicapés</p>
+            </div>
+            <div class="col-md-4 text-end">
+                <div class="badge bg-warning text-dark p-2">
+                    <i class="fas fa-utensils me-1"></i>{{ recettes.count }} recettes
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Filtres -->
+    <div class="glass-card p-4 mb-4">
+        <div class="row g-3">
+            <!-- Filtre par type de repas -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">
+                    <i class="fas fa-utensil-spoon me-1"></i>Type de repas
+                </label>
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="{% url 'recettes' %}"
+                       class="btn btn-sm {% if not type_actuel %}btn-primary{% else %}btn-outline-primary{% endif %}">
+                        Tous
+                    </a>
+                    {% for type_key, type_label in types_repas %}
+                    <a href="{% url 'recettes' %}?type_repas={{ type_key }}"
+                       class="btn btn-sm {% if type_actuel == type_key %}btn-primary{% else %}btn-outline-primary{% endif %}">
+                        {{ type_label }}
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <!-- Filtre par difficulté -->
+            <div class="col-md-6">
+                <label class="form-label fw-semibold">
+                    <i class="fas fa-chart-line me-1"></i>Difficulté
+                </label>
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="{% url 'recettes' %}"
+                       class="btn btn-sm {% if not difficulte_actuelle %}btn-primary{% else %}btn-outline-primary{% endif %}">
+                        Toutes
+                    </a>
+                    {% for diff_key, diff_label in difficultes %}
+                    <a href="{% url 'recettes' %}?difficulte={{ diff_key }}"
+                       class="btn btn-sm {% if difficulte_actuelle == diff_key %}btn-primary{% else %}btn-outline-primary{% endif %}">
+                        {{ diff_label }}
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Statistiques -->
+    <div class="row g-3 mb-4">
+        <div class="col-md-3">
+            <div class="glass-card p-3 text-center">
+                <i class="fas fa-clock fa-2x text-primary mb-2"></i>
+                <h5 class="mb-1">
+                    {% if recettes %}
+                        {{ recettes.0.get_temps_total }} min
+                    {% else %}
+                        0 min
+                    {% endif %}
+                </h5>
+                <small class="text-muted">Temps moyen</small>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="glass-card p-3 text-center">
+                <i class="fas fa-user-friends fa-2x text-success mb-2"></i>
+                <h5 class="mb-1">2 pers</h5>
+                <small class="text-muted">Portion standard</small>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="glass-card p-3 text-center">
+                <i class="fas fa-star fa-2x text-warning mb-2"></i>
+                <h5 class="mb-1">
+                    {% with total_favoris=recettes|dictsortreversed:"favoris" %}
+                        {% if total_favoris.0 %}
+                            {{ total_favoris.0.favoris }}
+                        {% else %}
+                            0
+                        {% endif %}
+                    {% endwith %}
+                </h5>
+                <small class="text-muted">Recette favorite</small>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="glass-card p-3 text-center">
+                <i class="fas fa-fire fa-2x text-danger mb-2"></i>
+                <h5 class="mb-1">
+                    {% with total_tentatives=recettes|dictsortreversed:"tentatives" %}
+                        {% if total_tentatives.0 %}
+                            {{ total_tentatives.0.tentatives }}
+                        {% else %}
+                            0
+                        {% endif %}
+                    {% endwith %}
+                </h5>
+                <small class="text-muted">Tentatives réussies</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Liste des recettes -->
+    <div class="row g-4">
+        {% for recette in recettes %}
+        <div class="col-lg-4 col-md-6">
+            <div class="glass-card h-100">
+                <!-- Image -->
+                <div class="recette-image position-relative" style="height: 200px; overflow: hidden; border-radius: 15px 15px 0 0;">
+                    <img src="{{ recette.get_image_url }}"
+                         alt="{{ recette.nom }}"
+                         style="width: 100%; height: 100%; object-fit: cover;">
+
+                    <!-- Badge difficulté -->
+                    <div class="position-absolute top-0 end-0 m-3">
+                        {% if recette.difficulte == 'facile' %}
+                            <span class="badge bg-success">
+                                <i class="fas fa-check me-1"></i>Facile
+                            </span>
+                        {% elif recette.difficulte == 'moyen' %}
+                            <span class="badge bg-warning text-dark">
+                                <i class="fas fa-circle me-1"></i>Moyen
+                            </span>
+                        {% else %}
+                            <span class="badge bg-danger">
+                                <i class="fas fa-fire me-1"></i>Difficile
+                            </span>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <!-- Contenu -->
+                <div class="p-4">
+                    <!-- Type de repas -->
+                    <span class="badge bg-info mb-2">
+                        <i class="fas fa-{{ recette.type_repas|cut:' ' }} me-1"></i>
+                        {{ recette.get_type_repas_display }}
+                    </span>
+
+                    <!-- Titre -->
+                    <h5 class="mb-2">{{ recette.nom }}</h5>
+
+                    <!-- Description -->
+                    <p class="text-muted small mb-3">
+                        {{ recette.description|truncatechars:100 }}
+                    </p>
+
+                    <!-- Métadonnées -->
+                    <div class="row g-2 mb-3">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-clock text-primary me-2"></i>
+                                <div>
+                                    <small class="text-muted d-block">Préparation</small>
+                                    <strong>{{ recette.temps_preparation }} min</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-users text-success me-2"></i>
+                                <div>
+                                    <small class="text-muted d-block">Personnes</small>
+                                    <strong>{{ recette.nombre_personnes }}</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Adapté pour -->
+                    {% if recette.adapte_pour %}
+                    <div class="mb-3">
+                        <small class="text-muted d-block mb-1">Adapté pour :</small>
+                        <span class="badge bg-light text-dark border">
+                            {{ recette.adapte_pour|truncatechars:30 }}
+                        </span>
+                    </div>
+                    {% endif %}
+
+                    <!-- Actions -->
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="text-muted small">
+                            <i class="far fa-heart me-1"></i>{{ recette.favoris }}
+                            <i class="fas fa-utensils ms-3 me-1"></i>{{ recette.tentatives }}
+                        </div>
+                        <div class="d-flex gap-2">
+                            <a href="{% url 'ajouter_favori' 'recette' recette.id %}"
+                               class="btn btn-sm btn-outline-danger"
+                               title="Ajouter aux favoris">
+                                <i class="far fa-heart"></i>
+                            </a>
+                            <a href="{% url 'recette_detail' recette.slug %}"
+                               class="btn btn-sm btn-gradient">
+                                Voir <i class="fas fa-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% empty %}
+        <div class="col-12">
+            <div class="glass-card p-5 text-center">
+                <i class="fas fa-utensils fa-3x text-muted mb-3"></i>
+                <h4 class="text-muted">Aucune recette pour le moment</h4>
+                <p>Les recettes seront bientôt disponibles !</p>
+                <a href="#" class="btn btn-gradient mt-2">
+                    <i class="fas fa-plus me-2"></i>Proposer une recette
+                </a>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <!-- Section "Pourquoi ces recettes ?" -->
+    <div class="glass-card p-4 mt-5">
+        <h3 class="gradient-text fw-bold mb-4">
+            <i class="fas fa-heart me-2"></i>Pourquoi des recettes adaptées ?
+        </h3>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="d-flex">
+                    <div class="rounded-circle bg-primary p-3 me-3">
+                        <i class="fas fa-user-md fa-lg text-white"></i>
+                    </div>
+                    <div>
+                        <h5>Conseils nutritionnels</h5>
+                        <p class="text-muted small">Élaborées avec des nutritionnistes spécialisés</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="d-flex">
+                    <div class="rounded-circle bg-success p-3 me-3">
+                        <i class="fas fa-check-circle fa-lg text-white"></i>
+                    </div>
+                    <div>
+                        <h5>Testées et approuvées</h5>
+                        <p class="text-muted small">Par des mamans d'enfants handicapés</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="d-flex">
+                    <div class="rounded-circle bg-warning p-3 me-3">
+                        <i class="fas fa-bolt fa-lg text-white"></i>
+                    </div>
+                    <div>
+                        <h5>Faciles à préparer</h5>
+                        <p class="text-muted small">Instructions claires et ingrédients accessibles</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.recette-image img {
+    transition: transform 0.5s ease;
+}
+.recette-image:hover img {
+    transform: scale(1.05);
+}
+.glass-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+}
+.badge.bg-light {
+    border: 1px solid #dee2e6;
+}
+</style>
+
+{% endblock %}
