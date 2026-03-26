@@ -55,7 +55,7 @@ En France, **168 000+ associations** sont enregistrées rien qu'à Paris. Pour u
 - Système de réservation via WhatsApp
 - Possibilité de proposer un don
 
-### 🔐 Authentification complète
+###  Authentification complète
 - Inscription / Connexion / Déconnexion
 - Réinitialisation de mot de passe par email
 - Pages protégées par `@login_required`
@@ -192,7 +192,7 @@ streamlit run Rnaapp.py
 
 ---
 
-## 🧠 Ce que j'ai appris
+##  Ce que j'ai appris
 
 - Concevoir une **application web full-stack** de A à Z (Django + frontend moderne)
 - Implémenter un **chatbot IA** avec recherche par mots-clés et scoring de confiance
@@ -204,7 +204,7 @@ streamlit run Rnaapp.py
 
 ---
 
-## 👩‍💻 Auteure
+##  Auteure
 
 **Meriem DABDOUBI** — Étudiante B3 Data & IA @ ECE Paris  
 [GitHub](https://github.com/Merieem2222)
