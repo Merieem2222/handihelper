@@ -1,4 +1,4 @@
-# ♿ HandiHelper — Plateforme Web IA d'Aide aux Familles d'Enfants Handicapés
+#  HandiHelper — Plateforme Web IA d'Aide aux Familles d'Enfants Handicapés
 
 > Application web complète combinant chatbot IA, analyse de données associatives, dashboard gamifié, système de recettes adaptées et plateforme de don de matériel — le tout pensé pour accompagner les mamans d'enfants en situation de handicap au quotidien.
 
@@ -12,15 +12,15 @@
 
 ---
 
-## 🎯 Le problème
+##  Le problème
 
 En France, **168 000+ associations** sont enregistrées rien qu'à Paris. Pour une famille confrontée au handicap d'un enfant, trouver les bonnes ressources — associations, recettes adaptées, matériel spécialisé — est un vrai parcours du combattant. HandiHelper centralise tout en une seule plateforme accessible et bienveillante.
 
 ---
 
-## 🚀 Fonctionnalités
+##  Fonctionnalités
 
-### 🤖 HandiBot — Chatbot IA intelligent
+###  HandiBot — Chatbot IA intelligent
 - Moteur de recherche sémantique dans une base de FAQ spécialisée handicap
 - Extraction automatique des mots-clés importants (filtrage des stop words)
 - Système de score de confiance (haute / moyenne / connexe)
@@ -28,28 +28,28 @@ En France, **168 000+ associations** sont enregistrées rien qu'à Paris. Pour u
 - Historique des conversations par session
 - Interface de chat en temps réel via AJAX
 
-### 📊 Dashboard gamifié
+###  Dashboard gamifié
 - Tableau de bord personnalisé avec message d'accueil
 - Système de points, badges et niveaux de progression
 - Mini-jeux éducatifs quotidiens
 - Suivi de la progression hebdomadaire
 - Chat express avec questions fréquentes pré-remplies
 
-### 📝 Articles & Blog
+###  Articles & Blog
 - Articles éducatifs catégorisés (avec filtrage par catégorie)
 - Système de likes, vues et temps de lecture
 - Commentaires avec notation (1-5 étoiles)
 - Modification avec historique des versions
 - Niveaux de difficulté (débutant / intermédiaire / avancé)
 
-### 🍽️ Recettes adaptées
+###  Recettes adaptées
 - Recettes spécifiquement conçues pour les besoins nutritionnels des enfants handicapés
 - Filtrage par type de repas et difficulté
 - Système de favoris et compteur de tentatives
 - Propositions de recettes par la communauté (avec modération)
 - Champ "Adapté pour" (dysphagie, allergie gluten, etc.)
 
-### 🎁 Plateforme de don de matériel
+###  Plateforme de don de matériel
 - Catalogue de matériel adapté gratuit (fauteuils, jeux sensoriels, tablettes CAA…)
 - Filtrage par catégorie (mobilité, confort, activités)
 - Système de réservation via WhatsApp
@@ -61,7 +61,7 @@ En France, **168 000+ associations** sont enregistrées rien qu'à Paris. Pour u
 - Pages protégées par `@login_required`
 - Profil utilisateur
 
-### 📈 Analyse de données RNA (module Streamlit)
+###  Analyse de données RNA (module Streamlit)
 - Analyse de **168 025 associations** parisiennes (données RNA — Ministère de l'Intérieur)
 - Dashboard global : statuts, arrondissements, décennies, thématiques
 - Dashboard handicap : filtrage par type (autisme, surdité, cécité, moteur, mental)
@@ -71,7 +71,7 @@ En France, **168 000+ associations** sont enregistrées rien qu'à Paris. Pour u
 
 ---
 
-## 🏗️ Architecture du projet
+##  Architecture du projet
 
 ```
 handihelper/
@@ -108,7 +108,7 @@ handihelper/
 
 ---
 
-## 📸 Aperçus
+##  Aperçus
 
 ### Analyse globale des associations RNA
 ![Analyse RNA](analyse_associations_paris.png)
@@ -118,7 +118,7 @@ handihelper/
 
 ---
 
-## 🗃️ Modèles de données (12 modèles)
+##  Modèles de données (12 modèles)
 
 | Modèle | Description |
 |--------|-------------|
@@ -137,7 +137,7 @@ handihelper/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ```bash
 # Cloner le repo
@@ -176,7 +176,7 @@ streamlit run Rnaapp.py
 
 ---
 
-## 🛠️ Stack technique
+##  Stack technique
 
 | Composant | Technologies |
 |-----------|-------------|
